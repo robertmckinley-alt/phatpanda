@@ -1,0 +1,47 @@
+{
+  "r3.heroSpokaneCanopy": {
+    "localPath": "/assets/img/higgsfield/r3-brandhouse/hero-spokane-canopy.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_201022_7ab80fa9-d421-4858-a852-b5288b2fc76f.webp",
+    "model": "gpt_image_2_6",
+    "jobId": "7ab80fa9-d421-4858-a852-b5288b2fc76f",
+    "aspectRatio": "16:9",
+    "resolution": "2k",
+    "quality": "high",
+    "width": 1920,
+    "height": 1086,
+    "bytes": 643822,
+    "format": "webp",
+    "moderationSoftened": false,
+    "visualVerification": "pass - authentic indoor cannabis cultivation canopy with frosted purple-and-emerald flowering colas, serrated fan leaves, trellis netting, stainless rolling benches, and overhead LED light bars; zero text/logos/ornamental herbs."
+  },
+  "r3.heroCraftHouseLight": {
+    "localPath": "/assets/img/higgsfield/r3-brandhouse/hero-craft-house-light.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_201032_ff109eec-00cd-4e45-b1ed-ae7397a90925.webp",
+    "model": "gpt_image_2_6",
+    "jobId": "ff109eec-00cd-4e45-b1ed-ae7397a90925",
+    "aspectRatio": "16:9",
+    "resolution": "2k",
+    "quality": "high",
+    "width": 1920,
+    "height": 1086,
+    "bytes": 418422,
+    "format": "webp",
+    "moderationSoftened": false,
+    "visualVerification": "pass - authentic sunlit limestone plinth featuring three clear glass curing jars packed with dense trichome-frosted emerald-and-purple cannabis buds beside a matte-black jar of golden amber live resin; zero text/logos/ornamental herbs."
+  },
+  "r3.heroDarkBrandhouse": {
+    "localPath": "/assets/img/higgsfield/r3-brandhouse/hero-dark-brandhouse.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_202953_0d952889-988d-485f-af9b-ca766f3a6fe5.webp",
+    "model": "gpt_image_2_6",
+    "jobId": "0d952889-988d-485f-af9b-ca766f3a6fe5",
+    "aspectRatio": "16:9",
+    "resolution": "2k",
+    "quality": "high",
+    "width": 1920,
+    "height": 1086,
+    "bytes": 258564,
+    "format": "webp",
+    "moderationSoftened": false,
+    "visualVerification": "pass - authentic dark obsidian studio still life on matte slate stone with two clear glass apothecary curing jars packed with dense trichome-frosted purple-and-emerald indoor cannabis buds beside an open matte-black jar of gleaming golden-amber live resin, subtle emerald rim lighting, and jet-black negative space on the left; zero text, logos, daisies, lavender, or ornamental wildflowers."
+  }
+}
