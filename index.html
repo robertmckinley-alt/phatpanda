@@ -1,886 +1,767 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Phat Panda — Premium Washington Cannabis | Spokane Valley, WA</title>
-<meta name="description" content="Phat Panda is a top-ranked Washington cannabis cultivator producing premium flower, concentrates, vapes, and edibles. Award-winning brands since 2014.">
-<link rel="canonical" href="https://phatpanda.com/">
-<meta name="theme-color" content="#000000">
-<meta name="robots" content="index, follow, max-image-preview:large">
-
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Phat Panda">
-<meta property="og:title" content="Phat Panda — Premium Washington Cannabis">
-<meta property="og:description" content="Award-winning cannabis cultivator. Family of brands. Since 2014.">
-<meta property="og:url" content="https://phatpanda.com/">
-<meta property="og:image" content="/assets/img/logos/PP-BlackGreen-Square.svg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@phatpanda">
-
-<link rel="icon" type="image/svg+xml" href="/assets/img/logos/PP-BlackGreen-Square.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://phatpanda.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800;900&family=Archivo+Black&family=Inter:wght@300;400;500;600&family=Fraunces:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Phat Panda","alternateName":"Grow Op Farms","url":"https://phatpanda.com","logo":"/assets/img/logos/PP-BlackGreen-Square.svg","foundingDate":"2014","founders":[{"@type":"Person","name":"Robert McKinley"},{"@type":"Person","name":"Katrina McKinley"}],"address":{"@type":"PostalAddress","streetAddress":"2611 N Woodruff Rd","addressLocality":"Spokane Valley","addressRegion":"WA","postalCode":"99206-4138","addressCountry":"US"},"sameAs":["https://www.facebook.com/phatpandastore/","https://www.instagram.com/phatpanda/","https://twitter.com/phatpanda","https://www.youtube.com/channel/UCqo7FtH5laZXTYvu8_jVYcw"]}
-</script>
-
-<style>
-:root{
-  --green:#72BC44;
-  --green-2:#8FD45F;
-  --green-dark:#5DA035;
-  --ink:#0A0A0A;
-  --bone:#F4F1EA;
-  --paper:#FAF8F2;
-  --line:rgba(255,255,255,.12);
-  --line-dark:rgba(0,0,0,.12);
-  --font-display:"Archivo Black","Archivo",system-ui,sans-serif;
-  --font-sans:"Archivo","Inter",system-ui,sans-serif;
-  --font-serif:"Fraunces",Georgia,serif;
-}
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
-html,body{margin:0;padding:0}
-body{
-  font-family:var(--font-sans);
-  background:var(--ink);
-  color:var(--bone);
-  -webkit-font-smoothing:antialiased;
-  overflow-x:hidden;
-  font-size:16px;
-  line-height:1.55;
-  position:relative;
-}
-/* Big faint Phat Panda watermark — fixed to viewport, blends through every section background.
-   mix-blend-mode lets the logo tint whatever's below it regardless of z-index. */
-body::after{
-  content:"";
-  position:fixed;
-  inset:0;
-  background:url('/assets/img/logos/PP-WhiteGreen-Stacked.svg') center center / 70vmin no-repeat;
-  opacity:.08;
-  mix-blend-mode:overlay;
-  pointer-events:none;
-  z-index:60;
-}
-@media(max-width:680px){body::after{background-size:90vmin}}
-img,svg{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
-button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
-.wrap{max-width:1440px;margin:0 auto;padding:0 32px}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.skip-link{position:absolute;left:-9999px;background:var(--green);color:#000;padding:12px 18px;z-index:9999;font-weight:600}
-.skip-link:focus{left:8px;top:8px}
-
-/* ─── AGE GATE ─── */
-#gate{position:fixed;inset:0;background:rgba(0,0,0,.96);backdrop-filter:blur(20px);z-index:9000;display:flex;align-items:center;justify-content:center;padding:24px;animation:fade .4s ease}
-#gate[hidden]{display:none}
-.gate-card{max-width:560px;width:100%;text-align:center;border:1px solid var(--line);padding:48px 36px;background:linear-gradient(180deg,#0c0c0c,#000)}
-.gate-card img{height:64px;margin:0 auto 24px}
-.gate-card h2{font-family:var(--font-display);font-size:clamp(28px,3.5vw,40px);letter-spacing:-.01em;margin:0 0 16px;text-transform:uppercase;line-height:1}
-.gate-card p{font-size:13px;color:rgba(255,255,255,.55);line-height:1.6;margin:0 0 32px}
-.gate-buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.gate-buttons button{padding:18px 44px;font-family:var(--font-display);font-size:14px;text-transform:uppercase;letter-spacing:.1em;border-radius:0;transition:all .2s}
-.btn-enter{background:var(--green);color:#000}
-.btn-enter:hover{background:var(--green-2);transform:translateY(-2px)}
-.btn-leave{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.3)}
-.btn-leave:hover{background:#fff;color:#000}
-@keyframes fade{from{opacity:0}to{opacity:1}}
-
-/* ─── NAV ─── */
-.nav{position:fixed;top:0;left:0;right:0;z-index:80;padding:20px 32px;display:flex;align-items:center;justify-content:space-between;background:rgba(0,0,0,.55);backdrop-filter:blur(14px);transition:background .3s,backdrop-filter .3s;border-bottom:1px solid rgba(255,255,255,.06)}
-.nav.is-pinned{background:rgba(0,0,0,.88);backdrop-filter:blur(22px);border-bottom-color:rgba(255,255,255,.1)}
-.nav-logo{display:flex;align-items:center;gap:10px;color:#fff;font-family:var(--font-display);font-size:14px;letter-spacing:.04em;text-transform:uppercase}
-.nav-logo img{height:32px;width:auto}
-.nav-links{display:flex;gap:32px;align-items:center}
-.nav-links a{color:#fff;font-size:12px;text-transform:uppercase;letter-spacing:.15em;font-weight:500;position:relative}
-.nav-links a:hover{color:var(--green)}
-.nav-cta{background:var(--green);color:#000!important;padding:10px 20px;mix-blend-mode:normal;letter-spacing:.1em;font-weight:600;transition:background .2s}
-.nav-cta:hover{background:var(--green-2);color:#000!important}
-.nav-burger{display:none;width:36px;height:36px;flex-direction:column;justify-content:center;align-items:center;gap:5px}
-.nav-burger span{width:24px;height:1.5px;background:#fff;transition:transform .3s,opacity .3s}
-.nav-burger.is-open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
-.nav-burger.is-open span:nth-child(2){opacity:0}
-.nav-burger.is-open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
-@media(max-width:900px){
-  .nav-burger{display:flex}
-  .nav-links{position:fixed;top:0;right:0;width:80vw;max-width:380px;height:100vh;background:#000;flex-direction:column;justify-content:center;align-items:flex-start;padding:40px;gap:24px;transform:translateX(100%);transition:transform .4s cubic-bezier(.7,0,.3,1);mix-blend-mode:normal}
-  .nav-links.is-open{transform:translateX(0)}
-  .nav-links a{font-size:24px;letter-spacing:.04em}
-  .nav-cta{margin-top:24px;padding:16px 32px}
-}
-
-/* ─── HERO (documentary + award-first) ─── */
-.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:140px 0 120px;overflow:hidden;background:#000}
-.hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden}
-.hero-bg-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.05);transition:opacity 1.4s cubic-bezier(.2,.7,.2,1),transform 8s linear}
-.hero-bg-img.is-active{opacity:1;transform:scale(1.12)}
-.hero-bg::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.35) 30%,rgba(0,0,0,.6) 75%,rgba(0,0,0,.95) 100%);z-index:1}
-.hero-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 30% 40%,rgba(114,188,68,.18),transparent 60%);z-index:1;mix-blend-mode:overlay}
-.hero-inner{position:relative;z-index:2;max-width:1100px}
-.hero-eyebrow{display:flex;align-items:center;gap:14px;font-size:11px;text-transform:uppercase;letter-spacing:.3em;color:rgba(255,255,255,.7);font-weight:500;margin-bottom:28px}
-.hero-eyebrow::before{content:"";width:32px;height:1px;background:var(--green)}
-.hero-headline{position:relative;display:block}
-.hero-h{position:absolute;top:0;left:0;right:0;font-family:var(--font-display);line-height:.9;letter-spacing:-.03em;text-transform:uppercase;margin:0;color:#fff;text-shadow:0 4px 32px rgba(0,0,0,.55);opacity:0;transform:translateY(8px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
-.hero-h.is-active{opacity:1;transform:translateY(0);position:relative}
-.hero-h[data-i="0"]{font-size:clamp(72px,16vw,220px);line-height:.85;letter-spacing:-.04em}
-.hero-h-glyph{color:var(--green);font-style:italic;font-family:var(--font-serif);font-weight:400}
-.hero-h--award{font-size:clamp(56px,11vw,160px)}
-.hero-h--award em{font-style:italic;font-family:var(--font-serif);color:var(--green);font-weight:400;display:inline-block}
-.hero-h-years{display:block;font-family:var(--font-display);font-size:clamp(20px,2.5vw,36px);letter-spacing:.04em;color:var(--green);margin-top:8px;line-height:1}
-.hero-h--brands,.hero-h--craft{font-size:clamp(56px,11vw,150px)}
-.hero-h--brands em,.hero-h--craft em{font-style:italic;font-family:var(--font-serif);color:var(--green);font-weight:400}
-.hero-wordmark{display:flex;align-items:center;gap:18px;margin-top:36px;color:rgba(255,255,255,.85);font-family:var(--font-display);font-size:14px;letter-spacing:.18em;text-transform:uppercase}
-.hero-wordmark::before{content:"";width:48px;height:1px;background:rgba(255,255,255,.4)}
-.hero-tagline{max-width:560px;font-size:17px;line-height:1.55;color:rgba(255,255,255,.85);margin:28px 0 32px}
-.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
-.hero-cta a{display:inline-flex;align-items:center;gap:10px;padding:18px 32px;font-family:var(--font-display);font-size:13px;text-transform:uppercase;letter-spacing:.12em;transition:all .25s}
-.hero-cta .a-primary{background:var(--green);color:#000}
-.hero-cta .a-primary:hover{background:var(--green-2);transform:translateY(-2px)}
-.hero-cta .a-ghost{border:1px solid rgba(255,255,255,.4);color:#fff;backdrop-filter:blur(8px);background:rgba(0,0,0,.2)}
-.hero-cta .a-ghost:hover{border-color:#fff;background:#fff;color:#000}
-.hero-strain-tag{position:absolute;right:32px;bottom:120px;z-index:2;display:flex;flex-direction:column;align-items:flex-end;gap:8px;color:#fff}
-.hero-strain-tag-eyebrow{font-family:var(--font-display);font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.55)}
-.hero-strain-tag-name{font-family:var(--font-display);font-size:16px;letter-spacing:.06em;text-transform:uppercase;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);padding:8px 16px;border:1px solid rgba(255,255,255,.15)}
-.hero-bg-dots{position:absolute;left:32px;bottom:80px;z-index:3;display:flex;gap:8px}
-.hero-bg-dot{width:36px;height:3px;background:rgba(255,255,255,.3);border:0;padding:0;cursor:pointer;transition:background .25s,transform .25s}
-.hero-bg-dot:hover{background:rgba(255,255,255,.6)}
-.hero-bg-dot.is-active{background:var(--green);transform:scaleY(1.8)}
-.hero-scroll{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);font-size:10px;letter-spacing:.3em;color:rgba(255,255,255,.4);text-transform:uppercase;display:flex;flex-direction:column;align-items:center;gap:8px;z-index:2}
-.hero-scroll::after{content:"";width:1px;height:36px;background:var(--green);animation:drop 2s infinite}
-@keyframes drop{0%,100%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1)}}
-@media(max-width:880px){
-  .hero{padding:100px 0 100px}
-  .hero-award{font-size:clamp(40px,12vw,72px)}
-  .hero-award-years{font-size:16px}
-  .hero-strain-tag{display:none}
-  .hero-bg-dots{left:20px;bottom:60px}
-  .hero-wordmark{font-size:12px;gap:12px}
-  .hero-wordmark::before{width:32px}
-}
-
-/* ─── TICKER ─── */
-.ticker{background:var(--green);color:#000;padding:18px 0;overflow:hidden;border-top:1px solid #000;border-bottom:1px solid #000}
-.ticker-track{display:flex;gap:48px;white-space:nowrap;animation:scroll 50s linear infinite;font-family:var(--font-display);font-size:14px;letter-spacing:.15em;text-transform:uppercase}
-.ticker-track span{display:inline-flex;align-items:center;gap:48px}
-.ticker-track span::after{content:"✦";color:#000;opacity:.5}
-@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-
-/* ─── STORY ─── */
-.story{padding:160px 0;background:var(--ink);position:relative}
-.story-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:96px;align-items:start}
-.story-label{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--green);font-weight:500;margin-bottom:32px}
-.story h2{font-family:var(--font-display);font-size:clamp(36px,4.5vw,72px);line-height:.95;letter-spacing:-.02em;text-transform:uppercase;margin:0;color:#fff}
-.story h2 em{font-style:italic;font-family:var(--font-serif);color:var(--green);font-weight:400}
-.story-body p{font-size:18px;line-height:1.6;color:rgba(255,255,255,.7);margin:0 0 24px}
-.story-body p:first-child{font-size:22px;color:#fff;font-weight:400}
-.story-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:64px;padding-top:48px;border-top:1px solid var(--line)}
-.story-stat .num{font-family:var(--font-display);font-size:clamp(40px,5vw,72px);color:var(--green);line-height:1;letter-spacing:-.02em}
-.story-stat .lbl{font-size:12px;text-transform:uppercase;letter-spacing:.2em;color:rgba(255,255,255,.5);margin-top:12px}
-@media(max-width:880px){.story-grid{grid-template-columns:1fr;gap:48px}.story-stats{grid-template-columns:1fr 1fr}}
-
-/* ─── BRAND MARQUEE ─── */
-.marquee{padding:80px 0;background:var(--bone);color:#000;overflow:hidden;border-top:1px solid #000;border-bottom:1px solid #000;position:relative}
-.marquee-label{text-align:center;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#000;margin-bottom:48px;font-weight:500;opacity:.6}
-.marquee-stage{position:relative;height:200px;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.marquee-anchor{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:5;background:var(--bone);padding:18px 40px;border-radius:200px;box-shadow:0 0 70px 36px rgba(244,241,234,1);pointer-events:none}
-.marquee-anchor img{height:128px;width:auto;display:block}
-.marquee-track{display:flex;gap:80px;align-items:center;animation:scroll 35s linear infinite;width:max-content;position:absolute;left:0;top:50%;transform:translateY(-50%);will-change:transform}
-.marquee-track img{height:60px;width:auto;filter:none;opacity:.85;transition:opacity .3s;object-fit:contain;max-width:200px}
-.marquee-track img[alt="Dabstract"],.marquee-track img[alt=""][src*="Dabstract"]{height:40px;max-width:160px}
-.marquee-track img[alt="Cake House"],.marquee-track img[alt=""][src*="cakehouse"]{height:80px}
-.marquee-track img[alt="Kandy Shoppe"],.marquee-track img[alt=""][src*="Kandy"]{height:74px}
-.marquee-track img[alt="Dabstract"],.marquee-track img[alt=""][src*="Dabstract"]{height:40px}
-.marquee-track img[alt="Hot Sugar"],.marquee-track img[src*="Hot%20Sugar"]{height:46px}
-.marquee-track img[src*="Kandy%20Shoppe"],.marquee-track img[src*="Firecracker"],.marquee-track img[src*="Juice%20Box"]{height:64px}
-.marquee-track img[src*="cakehouse"]{height:68px}
-.marquee-track img:hover{opacity:1}
-
-/* ─── HOUSE OF BRANDS ─── */
-.brands{padding:140px 0;background:var(--ink)}
-.brands-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:80px;flex-wrap:wrap;gap:32px}
-.brands-head h2{font-family:var(--font-display);font-size:clamp(40px,5vw,84px);line-height:.95;letter-spacing:-.02em;text-transform:uppercase;margin:0}
-.brands-head h2 em{font-style:italic;font-family:var(--font-serif);color:var(--green);font-weight:400}
-.brands-filters{display:flex;gap:8px;flex-wrap:wrap}
-.brands-filters button{padding:10px 18px;font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:rgba(255,255,255,.6);border:1px solid var(--line);font-weight:500;transition:all .2s}
-.brands-filters button:hover{color:#fff;border-color:rgba(255,255,255,.4)}
-.brands-filters button.is-active{background:var(--green);color:#000;border-color:var(--green)}
-.brand-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
-@media(max-width:1100px){.brand-grid{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:760px){.brand-grid{grid-template-columns:repeat(2,1fr)}}
-.brand-card{position:relative;aspect-ratio:1;border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:32px;display:flex;flex-direction:column;justify-content:space-between;background:transparent;transition:background .3s,transform .3s;overflow:hidden;cursor:pointer}
-.brand-card{cursor:default}.brand-card:hover{transform:none}.brand-card .brand-card-arrow{display:none}
-.brand-card::before{content:"";position:absolute;inset:0;background:var(--green);transform:translateY(101%);transition:transform .5s cubic-bezier(.7,0,.3,1);z-index:0}
-.brand-card:hover::before{transform:translateY(0)}
-.brand-card>*{position:relative;z-index:1;transition:color .35s}
-.brand-card:hover{color:#000}
-.brand-card.is-hidden{display:none}
-.brand-card-logo{flex:1;display:flex;align-items:center;justify-content:center;padding:16px 0;min-height:0}
-.brand-card-logo img{max-height:96px;max-width:80%;width:auto;height:auto;object-fit:contain;filter:invert(1);transition:filter .35s}
-.brand-card:hover .brand-card-logo img{filter:invert(0)}
-.brand-card-body{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
-.brand-card-name{font-family:var(--font-display);font-size:14px;letter-spacing:.05em;text-transform:uppercase}
-.brand-card-cat{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:rgba(255,255,255,.5);transition:color .35s}
-.brand-card:hover .brand-card-cat{color:rgba(0,0,0,.6)}
-.brand-card-arrow{position:absolute;top:24px;right:24px;font-size:14px;opacity:0;transform:translate(-8px,8px);transition:all .35s}
-.brand-card:hover .brand-card-arrow{opacity:1;transform:translate(0,0)}
-
-/* ─── AWARDS ─── */
-.awards{padding:140px 0;background:var(--bone);color:#000}
-.awards-head{margin-bottom:80px;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:32px}
-.awards-head h2{font-family:var(--font-display);font-size:clamp(40px,5vw,84px);line-height:.95;letter-spacing:-.02em;text-transform:uppercase;margin:0;color:#000}
-.awards-head h2 em{font-style:italic;font-family:var(--font-serif);color:var(--green-dark);font-weight:400}
-.awards-head p{max-width:380px;font-size:16px;color:rgba(0,0,0,.65);margin:0}
-.awards-list{border-top:1px solid #000}
-.award-row{display:grid;grid-template-columns:140px 1fr 1fr 60px;gap:32px;padding:32px 0;border-bottom:1px solid var(--line-dark);align-items:baseline;cursor:default;transition:padding .3s,background .3s}
-.award-row:hover{padding-left:24px;background:rgba(0,0,0,.03)}
-.award-year{font-family:var(--font-display);font-size:24px;color:#000;letter-spacing:-.01em}
-.award-name{font-family:var(--font-display);font-size:clamp(20px,2vw,30px);text-transform:uppercase;letter-spacing:-.01em;line-height:1.1}
-.award-desc{font-size:15px;color:rgba(0,0,0,.6)}
-.award-mark{font-size:22px;text-align:right;color:var(--green-dark);transition:transform .3s}
-.award-row:hover .award-mark{transform:translateX(6px)}
-@media(max-width:760px){.award-row{grid-template-columns:60px 1fr;gap:16px;padding:20px 0}.award-desc,.award-mark{display:none}.award-year{font-size:16px}.award-name{font-size:18px}}
-
-/* ─── PRESS ─── */
-.press{padding:140px 0;background:var(--ink)}
-.press-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:64px;flex-wrap:wrap;gap:32px}
-.press-head h2{font-family:var(--font-display);font-size:clamp(36px,4vw,64px);line-height:.95;letter-spacing:-.02em;text-transform:uppercase;margin:0}
-.press-head h2 em{font-style:italic;font-family:var(--font-serif);color:var(--green);font-weight:400}
-.press-list{border-top:1px solid var(--line)}
-.press-row{display:grid;grid-template-columns:240px 1fr 60px;gap:32px;padding:28px 0;border-bottom:1px solid var(--line);align-items:center;text-decoration:none;color:#fff;transition:padding .3s,background .3s}
-.press-row:hover{padding-left:24px;background:rgba(255,255,255,.03)}
-.press-pub{font-family:var(--font-display);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--green)}
-.press-title{font-size:clamp(16px,1.6vw,22px);line-height:1.3;font-weight:500}
-.press-arrow{font-size:20px;color:rgba(255,255,255,.4);text-align:right;transition:transform .3s,color .3s}
-.press-row:hover .press-arrow{color:var(--green);transform:translate(6px,-6px)}
-@media(max-width:760px){.press-row{grid-template-columns:1fr;gap:6px;padding:20px 0}.press-arrow{display:none}}
-
-/* ─── BAMBOO TECH ─── */
-.bamboo-tabs{display:flex;gap:4px;flex-wrap:wrap;margin:32px 0 24px}
-.bamboo-tab{padding:10px 18px;font-family:var(--font-display);font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:rgba(0,0,0,.6);border:1px solid rgba(0,0,0,.2);transition:all .25s;background:transparent;cursor:pointer}
-.bamboo-tab:hover{background:rgba(0,0,0,.06);color:#000}
-.bamboo-tab.is-active{background:#000;color:var(--green);border-color:#000}
-.bamboo-content{margin-bottom:28px;min-height:140px}
-.bamboo-pane h3{font-family:var(--font-display);font-size:24px;line-height:1.05;margin:0 0 12px;text-transform:uppercase;letter-spacing:-.01em;color:#000}
-.bamboo-pane p{font-size:16px;line-height:1.55;color:rgba(0,0,0,.78);margin:0;max-width:560px}
-.bamboo-rotator{display:flex;flex-direction:column;align-items:center;gap:14px}
-.bamboo-rotator-frame{background:#000;border:2px solid #000;box-shadow:20px 20px 0 rgba(0,0,0,.18);width:100%;max-width:520px;aspect-ratio:4/3;position:relative;overflow:hidden}
-.bamboo-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s cubic-bezier(.2,.7,.2,1)}
-.bamboo-img.is-active{opacity:1}
-.bamboo-rotator-dots{display:flex;gap:8px}
-.bamboo-dot{width:10px;height:10px;border-radius:50%;background:rgba(0,0,0,.3);border:0;padding:0;cursor:pointer;transition:all .25s}
-.bamboo-dot:hover{background:rgba(0,0,0,.6)}
-.bamboo-dot.is-active{background:#000;transform:scale(1.3)}
-.bamboo-quote{margin-top:80px;padding:48px;background:#000;color:#fff;border-left:4px solid var(--green);max-width:880px}
-.bamboo-quote p:first-child{font-family:var(--font-serif);font-style:italic;font-size:clamp(20px,2.4vw,28px);line-height:1.4;margin:0 0 16px;color:#fff}
-.bamboo-quote-attr{font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:var(--green);margin:0;font-family:var(--font-display)}
-.bamboo-quote-note{font-size:12px;color:rgba(255,255,255,.5);margin:8px 0 0}
-@media(max-width:880px){
-  .bamboo-rotator-frame{box-shadow:10px 10px 0 rgba(0,0,0,.18)}
-  .bamboo-tabs{margin:24px 0 18px}
-  .bamboo-tab{padding:8px 14px;font-size:10px}
-}
-
-/* ─── TECH ─── */
-.tech{padding:160px 0;background:var(--green);color:#000;overflow:hidden;position:relative}
-.tech::before{content:"PANDA TECHNOLOGY · PANDA TECHNOLOGY · PANDA TECHNOLOGY · ";position:absolute;top:40px;left:0;right:0;white-space:nowrap;font-family:var(--font-display);font-size:14vw;line-height:1;color:rgba(0,0,0,.06);letter-spacing:-.02em;animation:scroll 80s linear infinite;width:max-content;pointer-events:none}
-.tech-grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;padding-top:80px}
-.tech-label{font-size:11px;letter-spacing:.3em;text-transform:uppercase;font-weight:500;margin-bottom:24px}
-.tech h2{font-family:var(--font-display);font-size:clamp(40px,5vw,80px);line-height:.95;letter-spacing:-.02em;text-transform:uppercase;margin:0 0 32px;color:#000}
-.tech h2 em{font-style:italic;font-family:var(--font-serif);color:#fff;font-weight:400}
-.tech p{font-size:18px;line-height:1.6;color:rgba(0,0,0,.75);max-width:520px}
-.tech ul{list-style:none;padding:0;margin:32px 0;display:grid;gap:12px}
-.tech li{padding-left:28px;position:relative;font-weight:500;font-size:15px}
-.tech li::before{content:"→";position:absolute;left:0;color:#000;font-weight:700}
-.tech-cta{display:inline-flex;align-items:center;gap:10px;padding:18px 32px;background:#000;color:#fff;font-family:var(--font-display);font-size:13px;text-transform:uppercase;letter-spacing:.12em;transition:all .25s;margin-top:16px}
-.tech-cta:hover{background:#fff;color:#000}
-.tech-mock{background:#000;color:#fff;padding:32px;border:2px solid #000;box-shadow:24px 24px 0 rgba(0,0,0,.15)}
-.tech-mock-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.1);margin-bottom:24px}
-.tech-mock-head strong{font-family:var(--font-display);font-size:13px;letter-spacing:.1em;text-transform:uppercase}
-.tech-mock-head span{font-size:11px;color:var(--green);letter-spacing:.15em;text-transform:uppercase}
-.tech-mock-rows{display:grid;gap:16px}
-.tech-mock-row{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px dashed rgba(255,255,255,.1);font-size:14px}
-.tech-mock-row strong{color:var(--green);font-family:var(--font-display);letter-spacing:.04em}
-.tech-mock-chart{display:flex;align-items:flex-end;gap:8px;height:120px;margin-top:24px}
-.tech-mock-chart i{flex:1;background:var(--green);display:block}
-@media(max-width:880px){.tech-grid{grid-template-columns:1fr;gap:48px}}
-
-/* ─── CTA BAND ─── */
-.cta-band{padding:140px 0;background:var(--ink);text-align:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.cta-band h2{font-family:var(--font-display);font-size:clamp(48px,7vw,120px);line-height:.9;letter-spacing:-.03em;text-transform:uppercase;margin:0 0 32px}
-.cta-band h2 em{font-style:italic;font-family:var(--font-serif);color:var(--green);font-weight:400}
-.cta-band p{font-size:18px;color:rgba(255,255,255,.6);max-width:540px;margin:0 auto 40px}
-.cta-band-buttons{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.cta-band-buttons a{padding:18px 36px;font-family:var(--font-display);font-size:13px;text-transform:uppercase;letter-spacing:.12em;transition:all .25s}
-.cta-band-buttons .a-primary{background:var(--green);color:#000}
-.cta-band-buttons .a-primary:hover{background:#fff;transform:translateY(-2px)}
-.cta-band-buttons .a-ghost{border:1px solid rgba(255,255,255,.25)}
-.cta-band-buttons .a-ghost:hover{border-color:var(--green);color:var(--green)}
-
-/* ─── FOOTER ─── */
-.foot{background:#000;padding:80px 0 0;color:#fff;border-top:1px solid var(--line)}
-.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;padding-bottom:64px}
-.foot-logo{display:flex;align-items:center;gap:12px;margin-bottom:24px}
-.foot-logo img{height:40px}
-.foot-logo span{font-family:var(--font-display);font-size:16px;letter-spacing:.04em;text-transform:uppercase}
-.foot-tag{color:rgba(255,255,255,.55);max-width:300px;font-size:14px;line-height:1.6}
-.foot h4{font-family:var(--font-display);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--green);margin:0 0 20px;font-weight:500}
-.foot ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
-.foot ul a{color:rgba(255,255,255,.65);font-size:14px;transition:color .2s}
-.foot ul a:hover{color:var(--green)}
-.foot address{font-style:normal;color:rgba(255,255,255,.65);font-size:14px;line-height:1.6}
-.foot-legal{border-top:1px solid var(--line);padding:24px 0;font-size:12px;color:rgba(255,255,255,.4);line-height:1.7}
-.foot-legal strong{color:rgba(255,255,255,.7);font-weight:500}
-.foot-legal p{margin:0 0 6px}
-@media(max-width:880px){.foot-grid{grid-template-columns:1fr 1fr;gap:32px}}
-@media(max-width:560px){.foot-grid{grid-template-columns:1fr}}
-
-/* ─── BACK TO TOP ─── */
-.totop{position:fixed;right:24px;bottom:24px;width:48px;height:48px;background:var(--green);color:#000;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-size:18px;opacity:0;transform:translateY(20px);transition:all .3s;z-index:50}
-.totop.is-on{opacity:1;transform:translateY(0)}
-.totop:hover{background:#fff;transform:translateY(-4px)}
-
-/* reveal */
-.reveal{opacity:0;transform:translateY(40px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
-.reveal.is-in{opacity:1;transform:translateY(0)}
-
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
-
-/* ─── MOBILE TIGHTENING ─── */
-@media(max-width:680px){
-  .wrap{padding:0 20px}
-  .hero{padding:120px 0 60px;min-height:auto}
-  .hero-eyebrow{font-size:10px;letter-spacing:.25em}
-  .hero-mark{font-size:clamp(56px,15vw,84px);line-height:.88}
-  .hero-meta{flex-direction:column;align-items:flex-start;gap:24px;margin-top:32px}
-  .hero-tagline{font-size:16px}
-  .hero-cta{width:100%}
-  .hero-cta a{flex:1;justify-content:center;padding:16px 20px;font-size:11px}
-  .ticker{padding:14px 0}
-  .ticker-track{font-size:12px;gap:32px}
-  .story{padding:80px 0}
-  .story-stats{grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
-  .marquee{padding:48px 0}
-  .marquee-track{gap:48px}
-  .marquee-track img{height:36px}
-  .marquee-stage{height:140px}
-  .marquee-anchor{padding:12px 22px;box-shadow:0 0 40px 20px rgba(244,241,234,1)}
-  .marquee-anchor img{height:72px}
-  .brands{padding:80px 0}
-  .brands-head{margin-bottom:48px}
-  .brand-card{padding:20px}
-  .brand-card-logo img{max-height:64px}
-  .awards-head h2{font-size:clamp(32px,8vw,48px)}
-  .award-row{padding:16px 0}
-  .press{padding:80px 0}
-  .press-head h2{font-size:clamp(28px,7vw,40px)}
-  .press-row{padding:18px 0}
-  .press-pub{font-size:11px}
-  .tech{padding:100px 0}
-  .tech-grid{grid-template-columns:1fr;gap:40px;padding-top:60px}
-  .bamboo-tabs{margin:20px 0 16px}
-  .bamboo-tab{padding:8px 12px;font-size:10px}
-  .bamboo-pane h3{font-size:20px}
-  .bamboo-pane p{font-size:15px}
-  .bamboo-rotator-frame{max-width:none;box-shadow:8px 8px 0 rgba(0,0,0,.18)}
-  .bamboo-quote{margin-top:48px;padding:32px 24px}
-  .cta-band{padding:80px 0}
-  .cta-band h2{font-size:clamp(40px,10vw,56px);line-height:.95}
-  .cta-band-buttons{flex-direction:column}
-  .cta-band-buttons a{width:100%;justify-content:center}
-  .foot{padding-top:48px}
-  .foot-legal{font-size:11px}
-  .totop{right:16px;bottom:16px}
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phat Panda — Twelve Brands. One Spokane Valley House.</title>
+  <meta name="description" content="Phat Panda (Grow Op Farms) is Washington's #1 Tier-3 cannabis producer seven consecutive years (2019–2025). Explore all 12 house brands, Spokane Valley cultivation, and 388+ WA retailers.">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+  <meta name="theme-color" content="#231F20">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://tile.openstreetmap.org">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="/assets/css/concept-10.css">
 </head>
-<body>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-<a href="#main" class="skip-link">Skip to content</a>
-
-<!-- AGE GATE — DISABLED FOR PREVIEW.
-     To re-enable: uncomment the block below and remove the AGE_GATE_DISABLED constant in the script tag at bottom.
-     The current JS uses a 30-day cookie ("pp_age=1; max-age=2592000") + localStorage fallback,
-     so once a visitor passes once they won't see the modal again for 30 days. -->
-<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" hidden>
-  <div class="gate-card">
-    <img src="/assets/img/logos/PP-WhiteGreen-Wide.svg" alt="Phat Panda">
-    <h2 id="gate-title">You must be 21+</h2>
-    <p>By entering, you confirm you are 21 years of age or older. Cannabis products are intended for adult use only. This product has intoxicating effects and may be habit forming. WAC&nbsp;314-55-155(5)</p>
-    <div class="gate-buttons">
-      <button class="btn-enter" id="g-yes">I'm 21 or older — enter</button>
-      <button class="btn-leave" id="g-no">Exit</button>
-    </div>
-  </div>
-</div>
-
-<!-- NAV -->
-<nav class="nav" id="nav">
-  <a href="#top" class="nav-logo" aria-label="Phat Panda home">
-    <img src="/assets/img/logos/PP-WhiteGreen-Wide.svg" alt="">
-  </a>
-  <button class="nav-burger" id="burger" aria-expanded="false" aria-label="Menu"><span></span><span></span><span></span></button>
-  <div class="nav-links" id="nav-links">
-    <a href="#story">About</a>
-    <a href="#brands">Brands</a>
-    <a href="/retailers.html">Find Us</a>
-    <a href="/news/">News</a>
-    <a href="#press">Press</a>
-    <a href="/careers.html">Careers</a>
-    <a href="https://phatpandadirect.com/" target="_blank" rel="noopener" class="nav-cta">Shop&nbsp;→</a>
-  </div>
-</nav>
-
-<main id="main">
-
-<!-- HERO — Documentary + Award-First -->
-<section class="hero" id="top">
-  <div class="hero-bg" aria-hidden="true">
-    <img class="hero-bg-img is-active" data-i="0" src="/assets/img/hero/room-1-white-runtz.jpg" alt="">
-    <img class="hero-bg-img" data-i="1" src="/assets/img/hero/room-2-wedding-cake.jpg" alt="">
-    <img class="hero-bg-img" data-i="2" src="/assets/img/hero/room-3-lust.jpg" alt="">
-    <img class="hero-bg-img" data-i="3" src="/assets/img/hero/room-4-beef-cake.jpg" alt="">
-  </div>
-  <div class="wrap">
-    <div class="hero-inner">
-      <p class="hero-eyebrow">Spokane Valley, WA &middot; Est. 2014 &middot; Now in WA, CA, MA</p>
-      <div class="hero-headline" aria-live="polite">
-        <h1 class="hero-h is-active" data-i="0">PHAT<br>PA<span class="hero-h-glyph">n</span>DA</h1>
-        <h1 class="hero-h hero-h--award" data-i="1">#1 WA <em>Producer</em><span class="hero-h-years">2019 &mdash; 2025 &middot; Seven Years Running</span></h1>
-        <h1 class="hero-h hero-h--brands" data-i="2">A family<br>of <em>12 brands.</em></h1>
-        <h1 class="hero-h hero-h--craft" data-i="3">Craft.<br>At <em>scale.</em></h1>
-      </div>
-      <div class="hero-wordmark">Phat Panda &middot; A house of 12 brands</div>
-      <p class="hero-tagline">A vertically-integrated cannabis company growing award-winning flower, concentrates, vapes, and edibles for the Panda family &mdash; coast to coast.</p>
-      <div class="hero-cta">
-        <a href="#brands" class="a-primary">Meet the family &rarr;</a>
-        <a href="https://phatpandadirect.com/" target="_blank" rel="noopener" class="a-ghost">Shop direct</a>
-      </div>
-    </div>
-  </div>
-  <div class="hero-strain-tag" aria-hidden="true">
-    <span class="hero-strain-tag-eyebrow">From the rooms</span>
-    <span class="hero-strain-tag-name" id="hero-strain-name">White Runtz</span>
-  </div>
-  <div class="hero-bg-dots" role="tablist" aria-label="Strain spotlight">
-    <button class="hero-bg-dot is-active" data-i="0" aria-label="White Runtz"></button>
-    <button class="hero-bg-dot" data-i="1" aria-label="Wedding Cake"></button>
-    <button class="hero-bg-dot" data-i="2" aria-label="Lust"></button>
-    <button class="hero-bg-dot" data-i="3" aria-label="Beef Cake"></button>
-  </div>
-  <div class="hero-scroll" aria-hidden="true">Scroll</div>
-</section>
-
-<!-- TICKER -->
-<div class="ticker" aria-hidden="true">
-  <div class="ticker-track">
-    <span>#1 WA Producer 2019&ndash;2025</span><span>DOPE Cup Winner</span><span>High Times Cannabis Cup</span><span>850+ Team Members</span><span>3 States &amp; Growing</span><span>12 Brands</span><span>Since 2014</span><span>Inlander Best of NW</span>
-    <span>#1 WA Producer 2019&ndash;2025</span><span>DOPE Cup Winner</span><span>High Times Cannabis Cup</span><span>850+ Team Members</span><span>3 States &amp; Growing</span><span>12 Brands</span><span>Since 2014</span><span>Inlander Best of NW</span>
-  </div>
-</div>
-
-<!-- STORY -->
-<section class="story" id="story">
-  <div class="wrap">
-    <div class="story-grid">
-      <div>
-        <p class="story-label">— Who we are</p>
-        <h2>From a 30-Panda crew to a <em>family of 850+.</em></h2>
-      </div>
-      <div class="story-body">
-        <p>Phat Panda was founded in 2014 by Robert and Katrina McKinley with a simple mission — bring the highest-quality, most affordable cannabis to market by combining advanced cultivation with state-of-the-art technology.</p>
-        <p>A decade later, we're the parent of a multi-state family of brands, recognized as one of the top cannabis producers in the Pacific Northwest, and home to one of the most loyal customer bases in the industry. We grow, extract, package, and ship every product under one roof — built by people who actually use what they make.</p>
-        <p>This is craft, at scale.</p>
-      </div>
-    </div>
-    <div class="story-stats">
-      <div class="story-stat"><div class="num">2014</div><div class="lbl">Founded</div></div>
-      <div class="story-stat"><div class="num">850+</div><div class="lbl">Team members</div></div>
-      <div class="story-stat"><div class="num">3</div><div class="lbl">States &amp; growing</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- MARQUEE -->
-<div class="marquee" aria-hidden="true">
-  <p class="marquee-label">— The Phat Panda family —</p>
-  <div class="marquee-stage">
-    <div class="marquee-track">
-    <img src="/assets/img/logos/sub-brands/Dabstract%20Black.svg" alt="Dabstract">
-    <img src="/assets/img/logos/sub-brands/Hot%20Sugar%20Black.svg" alt="Hot Sugar">
-    <img src="/assets/img/logos/sub-brands/SnickleFritz%20-%20Black.svg" alt="Snickle Fritz">
-    <img src="/assets/img/logos/sub-brands/Panda%20Pen%20Black.svg" alt="Panda Pen">
-    <img src="/assets/img/logos/sub-brands/Bangers%20Black.svg" alt="Bangers">
-    <img src="/assets/img/logos/sub-brands/Juice%20Box%20Full%20Color.svg" alt="Juice Box">
-    <img src="/assets/img/logos/sub-brands/cakehouse-stacked-004.svg" alt="Cake House">
-    <img src="/assets/img/logos/sub-brands/Kandy%20Shoppe%20Logo.svg" alt="Kandy Shoppe">
-    <img src="/assets/img/logos/sub-brands/Firecracker%20Full%20Color.svg" alt="Firecracker">
-    <img src="/assets/img/logos/sub-brands/Hotshotz%20Black.svg" alt="Hot Shotz">
-    <img src="/assets/img/logos/sub-brands/28Eluzion%20Blue.png" alt="Eluzion">
-    <img src="/assets/img/logos/sub-brands/Dabstract%20Black.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/Hot%20Sugar%20Black.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/SnickleFritz%20-%20Black.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/Panda%20Pen%20Black.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/Bangers%20Black.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/Juice%20Box%20Full%20Color.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/cakehouse-stacked-004.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/Kandy%20Shoppe%20Logo.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/Firecracker%20Full%20Color.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/Hotshotz%20Black.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/28Eluzion%20Blue.png" alt="">
-    <img src="/assets/img/logos/sub-brands/Dabstract%20Black.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/Hot%20Sugar%20Black.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/SnickleFritz%20-%20Black.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/Panda%20Pen%20Black.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/Bangers%20Black.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/Juice%20Box%20Full%20Color.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/cakehouse-stacked-004.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/Kandy%20Shoppe%20Logo.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/Firecracker%20Full%20Color.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/Hotshotz%20Black.svg" alt="">
-    <img src="/assets/img/logos/sub-brands/28Eluzion%20Blue.png" alt="">
-    </div>
-    <div class="marquee-anchor">
-      <img src="/assets/img/logos/PP-BlackGreen-Wide.svg" alt="Phat Panda">
-    </div>
-  </div>
-</div>
-
-<!-- HOUSE OF BRANDS -->
-<section class="brands" id="brands">
-  <div class="wrap">
-    <div class="brands-head">
-      <h2>A house of <em>brands.</em></h2>
-      <div class="brands-filters" role="tablist">
-        <button class="is-active" data-f="all">All</button>
-        <button data-f="flower">Flower</button>
-        <button data-f="concentrate">Concentrates</button>
-        <button data-f="vape">Vapes</button>
-        <button data-f="edible">Edibles</button>
-        <button data-f="beverage">Beverages</button>
-        <button data-f="preroll">Pre-Rolls</button>
-      </div>
-    </div>
-    <div class="brand-grid" id="brand-grid">
-      <a class="brand-card" data-cat="flower concentrate">
-        <div class="brand-card-logo"><img src="/assets/img/logos/PP-BlackGreen-Square.svg" alt="Phat Panda"></div>
-        <div class="brand-card-body"><span class="brand-card-name">Phat Panda</span><span class="brand-card-cat">Flower</span></div>
-      </a>
-      <a class="brand-card" data-cat="concentrate vape">
-        <div class="brand-card-logo"><img src="/assets/img/logos/sub-brands/Dabstract%20Black.svg" alt="Dabstract"></div>
-        <div class="brand-card-body"><span class="brand-card-name">Dabstract</span><span class="brand-card-cat">Concentrate</span></div>
-      </a>
-      <a class="brand-card" data-cat="edible">
-        <div class="brand-card-logo"><img src="/assets/img/logos/sub-brands/Hot%20Sugar%20Black.svg" alt="Hot Sugar"></div>
-        <div class="brand-card-body"><span class="brand-card-name">Hot Sugar</span><span class="brand-card-cat">Edible</span></div>
-      </a>
-      <a class="brand-card" data-cat="vape">
-        <div class="brand-card-logo"><img src="/assets/img/logos/sub-brands/Panda%20Pen%20Black.svg" alt="Panda Pen"></div>
-        <div class="brand-card-body"><span class="brand-card-name">Panda Pen</span><span class="brand-card-cat">Vape</span></div>
-      </a>
-      <a class="brand-card" data-cat="preroll">
-        <div class="brand-card-logo"><img src="/assets/img/logos/sub-brands/Bangers%20Black.svg" alt="Bangers"></div>
-        <div class="brand-card-body"><span class="brand-card-name">Bangers</span><span class="brand-card-cat">Pre-Roll</span></div>
-      </a>
-      <a class="brand-card" data-cat="vape">
-        <div class="brand-card-logo"><img src="/assets/img/logos/sub-brands/Juice%20Box%20Full%20Color.svg" alt="Juice Box"></div>
-        <div class="brand-card-body"><span class="brand-card-name">Juice Box</span><span class="brand-card-cat">Vape</span></div>
-      </a>
-      <a class="brand-card" data-cat="flower">
-        <div class="brand-card-logo"><img src="/assets/img/logos/sub-brands/cakehouse-stacked-004.svg" alt="Cake House"></div>
-        <div class="brand-card-body"><span class="brand-card-name">Cake House</span><span class="brand-card-cat">Flower</span></div>
-      </a>
-      <a class="brand-card" data-cat="flower">
-        <div class="brand-card-logo"><img src="/assets/img/logos/sub-brands/Kandy%20Shoppe%20Logo.svg" alt="Kandy Shoppe"></div>
-        <div class="brand-card-body"><span class="brand-card-name">Kandy Shoppe</span><span class="brand-card-cat">Flower</span></div>
-      </a>
-      <a class="brand-card" data-cat="flower concentrate vape">
-        <div class="brand-card-logo"><img src="/assets/img/logos/sub-brands/SnickleFritz%20-%20Black.svg" alt="Snickle Fritz"></div>
-        <div class="brand-card-body"><span class="brand-card-name">Snickle Fritz</span><span class="brand-card-cat">Flower</span></div>
-      </a>
-      <a class="brand-card" data-cat="beverage">
-        <div class="brand-card-logo"><img src="/assets/img/logos/sub-brands/Hotshotz%20Black.svg" alt="Hot Shotz"></div>
-        <div class="brand-card-body"><span class="brand-card-name">Hot Shotz</span><span class="brand-card-cat">Beverage</span></div>
-      </a>
-      <a class="brand-card" data-cat="flower">
-        <div class="brand-card-logo"><img src="/assets/img/logos/sub-brands/28Eluzion%20Blue.png" alt="Eluzion"></div>
-        <div class="brand-card-body"><span class="brand-card-name">Eluzion</span><span class="brand-card-cat">Flower</span></div>
-      </a>
-      <a class="brand-card" data-cat="preroll">
-        <div class="brand-card-logo"><img src="/assets/img/logos/sub-brands/Firecracker%20Full%20Color.svg" alt="Firecracker"></div>
-        <div class="brand-card-body"><span class="brand-card-name">Firecracker</span><span class="brand-card-cat">Pre-Roll</span></div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- AWARDS -->
-<section class="awards" id="awards">
-  <div class="wrap">
-    <div class="awards-head">
-      <h2>The work <em>speaks for itself.</em></h2>
-      <p>From the DOPE Cup to High Times Cannabis Cup, a decade of recognition across categories, regions, and reader-voted lists.</p>
-    </div>
-    <div class="awards-list">
-      <div class="award-row"><div class="award-year">Apr 2026</div><div class="award-name">Dabstract Live Resin · Spring drop</div><div class="award-desc">Pineapple Mintz · Tropical Trifle · Blueberry Pancakes · Apple Tartz · fresh-frozen single-source</div><div class="award-mark">→</div></div>
-      <div class="award-row"><div class="award-year">2019&ndash;2025</div><div class="award-name">#1 WA Producer</div><div class="award-desc">Seven consecutive years · top-selling Tier 3 producer · BDS / Headset rankings</div><div class="award-mark">→</div></div>
-      <div class="award-row"><div class="award-year">2020</div><div class="award-name">Inlander Best of NW</div><div class="award-desc">Best Cannabis Brand · Reader-voted, Spokane region</div><div class="award-mark">→</div></div>
-      <div class="award-row"><div class="award-year">2019</div><div class="award-name">High Times Cannabis Cup</div><div class="award-desc">Seattle · 1st place Vape Pens (Dabstract Orange Zkittlez)</div><div class="award-mark">→</div></div>
-      <div class="award-row"><div class="award-year">2019</div><div class="award-name">Seattle Cannabis Cup</div><div class="award-desc">3rd place Non-Solvent Hash · Point Break Live Rosin</div><div class="award-mark">→</div></div>
-      <div class="award-row"><div class="award-year">2018</div><div class="award-name">DOPE Cup Washington</div><div class="award-desc">Best Infused Pre-Roll · Most Potent Flower (GMO)</div><div class="award-mark">→</div></div>
-      <div class="award-row"><div class="award-year">2018</div><div class="award-name">DOPE Cup — Dabstract</div><div class="award-desc">6 placements including 1st THC Distillate and 1st Live Resin</div><div class="award-mark">→</div></div>
-      <div class="award-row"><div class="award-year">2018</div><div class="award-name">Green Entrepreneur 100</div><div class="award-desc">Cannabis Leaders list · Rob McKinley named to inaugural class</div><div class="award-mark">→</div></div>
-      <div class="award-row"><div class="award-year">2018</div><div class="award-name">High Times 100</div><div class="award-desc">Most Influential People in Cannabis</div><div class="award-mark">→</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- PRESS -->
-<section class="press" id="press">
-  <div class="wrap">
-    <div class="press-head">
-      <h2>In the <em>press.</em></h2>
-    </div>
-    <div class="press-list">
-      <a class="press-row" href="https://hightimes.com/culture/the-winners-of-the-high-times-100/" target="_blank" rel="noopener">
-        <div class="press-pub">High Times</div><div class="press-title">The 100 Most Influential People in Cannabis</div><div class="press-arrow">↗</div>
-      </a>
-      <a class="press-row" href="https://www.cannabisbusinesstimes.com/packaging-branding/marketing-your-cannabis-business/news/15703496/phat-pandas-co-founders-share-how-they-got-to-no-1-in-washingtons-marijuana-marketplace" target="_blank" rel="noopener">
-        <div class="press-pub">Cannabis Business Times</div><div class="press-title">Co-Founders Share How They Got to No. 1 in Washington</div><div class="press-arrow">↗</div>
-      </a>
-      <a class="press-row" href="https://mgretailer.com/business/growing-horticulture/phat-panda-has-created-the-perfect-marijuana-strain-factory/" target="_blank" rel="noopener">
-        <div class="press-pub">MG Retailer</div><div class="press-title">Phat Panda Has Created the Perfect Marijuana Strain Factory</div><div class="press-arrow">↗</div>
-      </a>
-      <a class="press-row" href="https://www.spokesman.com/stories/2018/apr/20/grow-op-farms-in-spokane-valley-expanding-its-alre/" target="_blank" rel="noopener">
-        <div class="press-pub">The Spokesman-Review</div><div class="press-title">Grow Op Farms expanding its already-huge cannabis business</div><div class="press-arrow">↗</div>
-      </a>
-      <a class="press-row" href="https://www.marijuanaventure.com/panda-monium/" target="_blank" rel="noopener">
-        <div class="press-pub">Marijuana Venture</div><div class="press-title">Panda-Monium: Washington's First Million-Dollar Month</div><div class="press-arrow">↗</div>
-      </a>
-      <a class="press-row" href="https://www.cannabistech.com/articles/inside-phat-panda/" target="_blank" rel="noopener">
-        <div class="press-pub">Cannabis Tech</div><div class="press-title">Inside Phat Panda — A Sophisticated Seed-to-Sale Operation</div><div class="press-arrow">↗</div>
-      </a>
-      <a class="press-row" href="https://seattlehashtag.com/blog/2021/9/22/know-your-grower-phat-panda" target="_blank" rel="noopener">
-        <div class="press-pub">Hashtag Cannabis</div><div class="press-title">Know Your Grower: Phat Panda</div><div class="press-arrow">↗</div>
-      </a>
-      <a class="press-row" href="https://www.youtube.com/watch?v=vWxKpn-pNRo" target="_blank" rel="noopener">
-        <div class="press-pub">Canna Cribs</div><div class="press-title">Inside a 60,000 Sq Ft Grow Op Farms Facility Tour</div><div class="press-arrow">↗</div>
-      </a>
-      <a class="press-row" href="https://www.newcannabisventures.com/washingtons-top-selling-producer-grow-op-farms-has-been-selling-phat-panda-products-like-crazy-and-could-have-the-states-first-1-million-month/" target="_blank" rel="noopener">
-        <div class="press-pub">New Cannabis Ventures</div><div class="press-title">Washington's Top-Selling Producer</div><div class="press-arrow">↗</div>
-      </a>
-      <a class="press-row" href="https://www.marijuanaventure.com/women-to-watch-katrina-mckinley/" target="_blank" rel="noopener">
-        <div class="press-pub">Marijuana Venture · 2024</div><div class="press-title">Women to Watch: Katrina McKinley</div><div class="press-arrow">↗</div>
-      </a>
-      <a class="press-row" href="https://www.marijuanaventure.com/panda-power/" target="_blank" rel="noopener">
-        <div class="press-pub">Marijuana Venture · 2020</div><div class="press-title">Panda Power — Inside the McKinley Operation</div><div class="press-arrow">↗</div>
-      </a>
-      <a class="press-row" href="https://www.spokesman.com/stories/2021/mar/15/qa-katrina-mckinley-coo-of-grow-op-farms-in-spokan/" target="_blank" rel="noopener">
-        <div class="press-pub">The Spokesman-Review · 2021</div><div class="press-title">Q&A with Katrina McKinley, COO of Grow Op Farms</div><div class="press-arrow">↗</div>
-      </a>
-      <a class="press-row" href="https://mgmagazine.com/press-releases/phat-panda-partners-with-sweetleaf-collective-501-3c-to-help-low-income-terminally-ill-patients-get-access-to-medical-cannabis/" target="_blank" rel="noopener">
-        <div class="press-pub">mg Magazine · 2023</div><div class="press-title">Phat Panda x Sweetleaf Collective — free medical cannabis for veterans &amp; patients</div><div class="press-arrow">↗</div>
-      </a>
-      <a class="press-row" href="https://www.youtube.com/watch?v=rajSGqSUxFk" target="_blank" rel="noopener">
-        <div class="press-pub">Lowtemp Industries · 2025</div><div class="press-title">Facility Tour — Washington's Largest Tier 3 Producer</div><div class="press-arrow">↗</div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- TECH — powered by Bamboo (getbamboo.com) -->
-<section class="tech" id="tech">
-  <div class="wrap">
-    <div class="tech-grid">
-      <div>
-        <p class="tech-label">— Powered by Bamboo</p>
-        <h2>Built on the <em>best stack</em> in cannabis.</h2>
-        <p>Running 12 brands across 3 states means traceability, compliance, and sales can't be an afterthought. We run our entire operation — seed-to-sale, CRM, manifests, sales orders, reporting — on <a href="https://getbamboo.com" target="_blank" rel="noopener" style="color:#000;text-decoration:underline;text-underline-offset:3px;font-weight:600">Bamboo</a>, the cannabis platform built for operators who actually scale.</p>
-
-        <div class="bamboo-tabs">
-          <button class="bamboo-tab is-active" data-bt="trace">Bamboo Trace</button>
-          <button class="bamboo-tab" data-bt="sales">Bamboo Sales</button>
-          <button class="bamboo-tab" data-bt="smart">Smart Cart AI</button>
-          <button class="bamboo-tab" data-bt="portal">Bamboo Portal</button>
-        </div>
-
-        <div class="bamboo-content" data-active="trace">
-          <div class="bamboo-pane" data-pane="trace">
-            <h3>Total visibility, total control.</h3>
-            <p>Seed-to-sale tracking compliant with BioTrack, Metrc, and CCRS — every state we operate in. Inventory updates in real-time across all our licenses, manifests generate in minutes, and labels print from one screen.</p>
-          </div>
-          <div class="bamboo-pane" data-pane="sales" hidden>
-            <h3>B2B sales without the spreadsheets.</h3>
-            <p>Centralized CRM for every retailer relationship. Customizable sales menus, email marketing, recommended orders, abandoned-cart tracking — all in one place, all wired to live inventory.</p>
-          </div>
-          <div class="bamboo-pane" data-pane="smart" hidden>
-            <h3>AI-powered order building.</h3>
-            <p>Smart Cart analyzes purchase history and preferences, then auto-builds an optimized order. Sales reps set the budget, pick categories, and Smart Cart drafts a complete cart in under a minute.</p>
-          </div>
-          <div class="bamboo-pane" data-pane="portal" hidden>
-            <h3>One login, every license.</h3>
-            <p>Single sign-on across multi-state, multi-license operations. Pre-defined role-based permissions, unified billing, accessible from any device. The control center for the whole company.</p>
-          </div>
-        </div>
-
-        <a href="https://getbamboo.com" target="_blank" rel="noopener" class="tech-cta">Learn about Bamboo ↗</a>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <div class="header-brand">
+        <a class="brand-mark" href="#top" aria-label="Phat Panda home">
+          <img src="/assets/img/logos/PP-BlackGreen-Wide.svg" alt="Phat Panda" width="70" height="46">
+        </a>
+        <span class="header-sep" aria-hidden="true"></span>
+        <span class="header-loc">Spokane Valley, WA</span>
       </div>
 
-      <div class="bamboo-rotator" aria-label="Bamboo platform screenshots">
-        <div class="bamboo-rotator-frame">
-          <img class="bamboo-img is-active" data-img="trace" src="https://getbamboo.com/wp-content/uploads/2022/09/products-inventory-tablet.webp" alt="Bamboo Trace inventory dashboard" loading="lazy">
-          <img class="bamboo-img" data-img="sales" src="https://getbamboo.com/wp-content/uploads/2024/04/Bamboo-Sales-Menu-1024x566.jpg" alt="Bamboo Sales menu" loading="lazy">
-          <img class="bamboo-img" data-img="smart" src="https://getbamboo.com/wp-content/uploads/2025/12/SmartCart.png" alt="Bamboo Smart Cart AI" loading="lazy">
-          <img class="bamboo-img" data-img="portal" src="https://getbamboo.com/wp-content/uploads/2022/09/products-macbook.webp" alt="Bamboo Portal interface" loading="lazy">
-        </div>
-        <div class="bamboo-rotator-dots">
-          <button class="bamboo-dot is-active" data-bt="trace" aria-label="Trace"></button>
-          <button class="bamboo-dot" data-bt="sales" aria-label="Sales"></button>
-          <button class="bamboo-dot" data-bt="smart" aria-label="Smart Cart"></button>
-          <button class="bamboo-dot" data-bt="portal" aria-label="Portal"></button>
-        </div>
-      </div>
-    </div>
-    <div class="bamboo-quote">
-      <p>"Bamboo has helped streamline the sales operation, allowing my team and I to focus more on the branding and cultivation side of the business."</p>
-      <p class="bamboo-quote-attr">Rob McKinley · Co-Founder, Phat Panda</p>
-      <p class="bamboo-quote-note">Featured on the Bamboo homepage as America's Top Privately-Owned Cultivator.</p>
-    </div>
-  </div>
-</section>
-<script>
-(function(){
-  var tabs=document.querySelectorAll('.bamboo-tab, .bamboo-dot');
-  var imgs=document.querySelectorAll('.bamboo-img');
-  var panes=document.querySelectorAll('.bamboo-pane');
-  var content=document.querySelector('.bamboo-content');
-  var idx=0, keys=['trace','sales','smart','portal'], auto;
-  function show(k){
-    tabs.forEach(function(t){ t.classList.toggle('is-active', t.dataset.bt===k); });
-    imgs.forEach(function(im){ im.classList.toggle('is-active', im.dataset.img===k); });
-    panes.forEach(function(p){ p.hidden = p.dataset.pane!==k; });
-    if (content) content.dataset.active=k;
-    idx=keys.indexOf(k);
-  }
-  tabs.forEach(function(t){ t.addEventListener('click', function(){ show(t.dataset.bt); clearInterval(auto); auto=setInterval(rotate,5000); }); });
-  function rotate(){ idx=(idx+1)%keys.length; show(keys[idx]); }
-  auto=setInterval(rotate, 5000);
-})();
-</script>
-<section class="cta-band">
-  <div class="wrap">
-    <h2>Join the <em>Panda family.</em></h2>
-    <p>850+ team members. Three states. Real benefits, real growth tracks, free product samples every month. We hire growers, packagers, scientists, designers — and we treat them like family.</p>
-    <div class="cta-band-buttons">
-      <a href="/careers.html" class="a-primary">View open roles →</a>
-      <a href="/contact.html" class="a-ghost">Wholesale inquiries</a>
-    </div>
-  </div>
-</section>
-</main>
-<footer class="foot">
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <a href="/" class="foot-logo"><img src="/assets/img/logos/PP-WhiteGreen-Wide.svg" alt="Phat Panda"></a>
-        <p class="foot-tag">Premium Washington cannabis since 2014. Cultivated, extracted, packaged and shipped by the Panda family in Spokane Valley, WA.</p>
-      </div>
-      <div>
-        <h4>Visit</h4>
-        <address>2611 N Woodruff Rd<br>Spokane Valley, WA 99206</address>
-        <p style="font-size:12px;color:rgba(255,255,255,.45);margin-top:12px;">Employee verification only:<br><a href="tel:+15046122673" style="color:var(--green)">+1 (504) 612-2673</a></p>
-      </div>
-      <div>
-        <h4>Explore</h4>
-        <ul>
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
           <li><a href="#story">About</a></li>
-          <li><a href="#brands">Brands</a></li>
-          <li><a href="/retailers.html">Find Us</a></li>
-          <li><a href="/news/">News</a></li>
-          <li><a href="/press.html">Press Kit</a></li>
+          <li><a href="#brands">12 Brands</a></li>
+          <li><a href="#find-us">Find Us</a></li>
           <li><a href="#awards">Awards</a></li>
-          <li><a href="#tech">Technology</a></li>
+          <li><a href="#press">Press</a></li>
+          <li><a href="#tech">Bamboo</a></li>
           <li><a href="/careers.html">Careers</a></li>
-          <li><a href="/contact.html">Contact</a></li>
-          <li><a href="/brand-guide.html">Brand Guide</a></li>
         </ul>
-      </div>
-      <div>
-        <h4>Follow</h4>
-        <ul class="social">
-          <li><a href="https://www.instagram.com/phatpanda/" target="_blank" rel="noopener">Instagram</a></li>
-          <li><a href="https://www.facebook.com/phatpandastore/" target="_blank" rel="noopener">Facebook</a></li>
-          <li><a href="https://twitter.com/phatpanda" target="_blank" rel="noopener">X / Twitter</a></li>
-          <li><a href="https://www.youtube.com/channel/UCqo7FtH5laZXTYvu8_jVYcw" target="_blank" rel="noopener">YouTube</a></li>
-        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="nav-shop" href="https://phatpandadirect.com/" target="_blank" rel="noopener">Shop Direct</a>
+        <a class="btn-primary-green btn-header" href="#find-us">Find Near You</a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
       </div>
     </div>
-    <div class="foot-legal">
-      <p><strong>Warning:</strong> This product has intoxicating effects and may be habit forming. Marijuana can impair concentration, coordination, and judgment. Do not operate a vehicle or machinery under the influence of this drug. There may be health risks associated with consumption of this product. For use only by adults 21 and older. Keep out of the reach of children. Marijuana products may be purchased by persons 21 years of age or older. WAC 314-55-155(5)</p>
-      <p style="padding-top:12px;border-top:1px solid var(--line);margin-top:16px;">© <span id="yr">2026</span> Phat Panda LLC. All rights reserved.</p>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#story">About</a></li>
+          <li><a href="#brands">12 Brands</a></li>
+          <li><a href="#find-us">Find Us</a></li>
+          <li><a href="#awards">Awards</a></li>
+          <li><a href="#press">Press</a></li>
+          <li><a href="#tech">Bamboo</a></li>
+          <li><a href="/careers.html">Careers</a></li>
+        </ul>
+        <div class="mobile-nav-actions">
+          <a class="btn-primary-green" href="#find-us">Find Near You</a>
+          <a class="btn-outline-dark" href="https://phatpandadirect.com/" target="_blank" rel="noopener">Shop Direct</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. Matte Charcoal Brand-House Hero -->
+    <section class="hero-house" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-split">
+          <div class="hero-copy">
+            <h1 id="hero-heading">TWELVE BRANDS. ONE SPOKANE VALLEY HOUSE.</h1>
+            <p class="hero-lead">Grow Op Farms / Phat Panda is Washington’s #1 Tier-3 cannabis producer seven consecutive years (2019–2025). Cultivated, extracted, infused, and packaged by 850+ team members under one Spokane Valley roof since 2014.</p>
+            <div class="hero-actions">
+              <a class="btn-primary-green" href="#brands">Explore the 12 Brands</a>
+              <a class="btn-outline-paper" href="#find-us">Find Near You</a>
+            </div>
+          </div>
+
+          <figure class="hero-media-frame">
+            <div class="hero-img-wrap">
+              <img src="/assets/img/higgsfield/r3-brandhouse/hero-spokane-canopy.webp" alt="Modern Pacific Northwest indoor cannabis cultivation room in Spokane Valley with stainless-steel benches and frosted flowering colas" width="1408" height="792" loading="eager">
+            </div>
+            <figcaption class="hero-media-caption">
+              <span>2611 N Woodruff Rd · Spokane Valley Indoor Cultivation</span>
+              <span class="tabular">60,000+ Sq Ft</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="credential-strip tabular" aria-label="Phat Panda brand-house credentials">
+          <div class="cred-item">
+            <strong>Est. 2014</strong>
+            <span>Spokane Valley, WA</span>
+          </div>
+          <div class="cred-item">
+            <strong>#1 WA Producer</strong>
+            <span>2019–2025 (7 Years Running)</span>
+          </div>
+          <div class="cred-item">
+            <strong>12 House Brands</strong>
+            <span>Cultivation to Confections</span>
+          </div>
+          <div class="cred-item">
+            <strong>388+ WA Retailers</strong>
+            <span>WA · CA · MA + MD &amp; MO</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Who We Are / Story & Spokane Cultivation -->
+    <section class="story-section" id="story" aria-labelledby="story-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="story-heading">Twelve years from one Woodruff Road roof</h2>
+          <p class="section-sub">Founded in 2014 by Robert and Katrina McKinley at 2611 N Woodruff Rd in Spokane Valley, Grow Op Farms / Phat Panda grew from an original 30-Panda crew into an 850+ person operation across three states &amp; growing—cultivating, extracting, and crafting twelve distinct brands in-house.</p>
+        </div>
+
+        <div class="scale-ledger tabular" aria-label="Facility and team scale">
+          <div class="scale-cell">
+            <strong>850+</strong>
+            <span>Team Members</span>
+          </div>
+          <div class="scale-cell">
+            <strong>60,000+</strong>
+            <span>Sq Ft Indoor Facility</span>
+          </div>
+          <div class="scale-cell">
+            <strong>80+</strong>
+            <span>Active Strains</span>
+          </div>
+          <div class="scale-cell">
+            <strong>800</strong>
+            <span>Mother Plants</span>
+          </div>
+          <div class="scale-cell">
+            <strong>3 States</strong>
+            <span>WA, CA, MA + MD &amp; MO</span>
+          </div>
+        </div>
+
+        <div class="story-grid">
+          <div class="founders-stack">
+            <figure class="founder-card">
+              <div class="founder-photo-wrap">
+                <img src="/assets/img/founders/rob.jpg" alt="Robert and Katrina McKinley, Co-Founders of Phat Panda" width="600" height="420" loading="lazy">
+              </div>
+              <figcaption>
+                <strong>Robert &amp; Katrina McKinley, Co-Founders</strong>
+                <p>Built Phat Panda in 2014 to pair craft indoor quality with disciplined multi-state scale. Rob has been recognized on both the <em>Green Entrepreneur 100</em> and <em>High Times 100</em>.</p>
+              </figcaption>
+            </figure>
+
+            <figure class="founder-card">
+              <div class="founder-photo-wrap">
+                <img src="/assets/img/founders/katrina.jpg" alt="Katrina McKinley, Co-Founder and COO of Grow Op Farms" width="600" height="420" loading="lazy">
+              </div>
+              <figcaption>
+                <strong>Katrina McKinley, Co-Founder &amp; COO</strong>
+                <p>Architect of the 12-brand portfolio and named a 2024 <em>Marijuana Venture</em> Woman to Watch, guiding operations from Woodruff Road to multi-state expansion.</p>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="rooms-showcase" aria-labelledby="rooms-gallery-title">
+            <div class="rooms-header">
+              <h3 id="rooms-gallery-title">Inside the Spokane Valley grow rooms</h3>
+              <span class="rooms-spec tabular" id="room-stage-spec">Bay 01 · Climate-Controlled Flower</span>
+            </div>
+
+            <div class="room-stage">
+              <img id="room-stage-img" src="/assets/img/hero/room-1-white-runtz.jpg" alt="White Runtz indoor flowering canopy inside Phat Panda Spokane Valley" width="960" height="640" loading="lazy">
+            </div>
+
+            <div class="room-caption-bar">
+              <strong id="room-stage-name">White Runtz</strong>
+              <p id="room-stage-desc">Dense, resin-heavy indoor canopy cultivated under calibrated LED arrays in Spokane Valley.</p>
+            </div>
+
+            <div class="room-selector" role="group" aria-label="Select Spokane Valley grow room">
+              <button type="button" class="room-btn is-active" aria-pressed="true" data-room="0">
+                <span class="room-btn-num tabular">01</span>
+                <span class="room-btn-label">White Runtz</span>
+              </button>
+              <button type="button" class="room-btn" aria-pressed="false" data-room="1">
+                <span class="room-btn-num tabular">02</span>
+                <span class="room-btn-label">Wedding Cake</span>
+              </button>
+              <button type="button" class="room-btn" aria-pressed="false" data-room="2">
+                <span class="room-btn-num tabular">03</span>
+                <span class="room-btn-label">Lust</span>
+              </button>
+              <button type="button" class="room-btn" aria-pressed="false" data-room="3">
+                <span class="room-btn-num tabular">04</span>
+                <span class="room-btn-label">Beef Cake</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CENTERPIECE — House of 12 Brands -->
+    <section class="brands-section" id="brands" aria-labelledby="brands-heading">
+      <div class="container">
+        <div class="brands-top">
+          <div class="section-head">
+            <h2 id="brands-heading">The House of 12 Brands</h2>
+            <p class="section-sub">Twelve distinct consumer identities—from flagship indoor flower and single-source hydrocarbon live resin to artisanal edibles, all-in-one vapes, infused pre-rolls, and beverages—crafted under one roof.</p>
+          </div>
+          <p class="brands-counter tabular" id="brand-visible-count" aria-live="polite">Showing 12 of 12 house brands</p>
+        </div>
+
+        <div class="brand-filters" role="group" aria-label="Filter house brands by category">
+          <button type="button" class="brand-filter is-active" aria-pressed="true" data-cat="all">All 12</button>
+          <button type="button" class="brand-filter" aria-pressed="false" data-cat="flower">Flower</button>
+          <button type="button" class="brand-filter" aria-pressed="false" data-cat="concentrate">Concentrates</button>
+          <button type="button" class="brand-filter" aria-pressed="false" data-cat="vape">Vapes</button>
+          <button type="button" class="brand-filter" aria-pressed="false" data-cat="edible">Edibles</button>
+          <button type="button" class="brand-filter" aria-pressed="false" data-cat="preroll">Pre-Rolls</button>
+          <button type="button" class="brand-filter" aria-pressed="false" data-cat="beverage">Beverages</button>
+        </div>
+
+        <!-- Inline Brand Dossier Spotlight -->
+        <article class="brand-dossier" id="brand-dossier" aria-live="polite">
+          <div class="dossier-plaque">
+            <img id="dossier-logo" src="/assets/img/logos/PP-BlackGreen-Square.svg" alt="Phat Panda logo" width="200" height="120">
+          </div>
+          <div class="dossier-body">
+            <div class="dossier-meta">
+              <span class="dossier-cat" id="dossier-cat">Flower · Pre-Rolls · Vapes</span>
+              <span class="dossier-badge" id="dossier-badge">Flagship House Brand</span>
+            </div>
+            <h3 id="dossier-name">Phat Panda</h3>
+            <p id="dossier-story">Flagship Washington indoor craft flower, pre-rolls, and vapes grown from an 800-mother genetic library in Spokane Valley. Ranked Washington’s #1 Tier-3 producer seven consecutive years (2019–2025).</p>
+            <ul class="dossier-accolades" id="dossier-accolades">
+              <li>#1 Washington Producer seven consecutive years (2019–2025)</li>
+              <li>2020 Inlander Best of NW — Best Cannabis Brand</li>
+              <li>80+ indoor strains cultivated at 2611 N Woodruff Rd</li>
+            </ul>
+          </div>
+          <div class="dossier-actions">
+            <a class="btn-primary-green" href="#find-us">Find Near You</a>
+            <a class="btn-outline-dark" href="/brand-guide.html">Brand Guide</a>
+          </div>
+        </article>
+
+        <!-- 12 Brand Cards Grid -->
+        <div class="brands-grid" id="brands-grid">
+          <button type="button" class="brand-card is-selected" data-brand="phat-panda" data-cats="flower preroll vape" aria-pressed="true">
+            <span class="brand-plaque">
+              <img src="/assets/img/logos/PP-BlackGreen-Square.svg" alt="Phat Panda logo" width="180" height="96" loading="lazy">
+            </span>
+            <span class="brand-card-body">
+              <span class="brand-card-cat">Flower · Pre-Rolls · Vapes</span>
+              <strong class="brand-card-name">Phat Panda</strong>
+              <span class="brand-card-desc">Flagship Washington indoor craft flower, pre-rolls, and vapes; #1 WA producer 2019–2025.</span>
+              <span class="brand-card-cue">Inspect brand dossier <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+            </span>
+          </button>
+
+          <button type="button" class="brand-card" data-brand="dabstract" data-cats="concentrate vape" aria-pressed="false">
+            <span class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/Dabstract%20Black.svg" alt="Dabstract logo" width="180" height="96" loading="lazy">
+            </span>
+            <span class="brand-card-body">
+              <span class="brand-card-cat">Concentrates · Vapes</span>
+              <strong class="brand-card-name">Dabstract</strong>
+              <span class="brand-card-desc">Hydrocarbon live resin &amp; distillate pioneer; 6 DOPE Cup placements &amp; Apr 2026 Spring Drop.</span>
+              <span class="brand-card-cue">Inspect brand dossier <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+            </span>
+          </button>
+
+          <button type="button" class="brand-card" data-brand="hot-sugar" data-cats="edible" aria-pressed="false">
+            <span class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/Hot%20Sugar%20Black.svg" alt="Hot Sugar logo" width="180" height="96" loading="lazy">
+            </span>
+            <span class="brand-card-body">
+              <span class="brand-card-cat">Edibles</span>
+              <strong class="brand-card-name">Hot Sugar</strong>
+              <span class="brand-card-desc">Artisanal infused edibles and confections crafted in-house for consistent dosing and flavor.</span>
+              <span class="brand-card-cue">Inspect brand dossier <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+            </span>
+          </button>
+
+          <button type="button" class="brand-card" data-brand="panda-pen" data-cats="vape" aria-pressed="false">
+            <span class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/Panda%20Pen%20Black.svg" alt="Panda Pen logo" width="180" height="96" loading="lazy">
+            </span>
+            <span class="brand-card-body">
+              <span class="brand-card-cat">Vapes</span>
+              <strong class="brand-card-name">Panda Pen</strong>
+              <span class="brand-card-desc">Sleek 1g all-in-one disposable vape line engineered for clean draw and strain-true terpenes.</span>
+              <span class="brand-card-cue">Inspect brand dossier <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+            </span>
+          </button>
+
+          <button type="button" class="brand-card" data-brand="bangers" data-cats="preroll" aria-pressed="false">
+            <span class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/Bangers%20Black.svg" alt="Bangers logo" width="180" height="96" loading="lazy">
+            </span>
+            <span class="brand-card-body">
+              <span class="brand-card-cat">Pre-Rolls</span>
+              <strong class="brand-card-name">Bangers</strong>
+              <span class="brand-card-desc">Heavy-hitting infused pre-rolls packed with indoor flower and potent concentrates.</span>
+              <span class="brand-card-cue">Inspect brand dossier <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+            </span>
+          </button>
+
+          <button type="button" class="brand-card" data-brand="juice-box" data-cats="vape" aria-pressed="false">
+            <span class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/Juice%20Box%20Full%20Color.svg" alt="Juice Box full color logo" width="180" height="96" loading="lazy">
+            </span>
+            <span class="brand-card-body">
+              <span class="brand-card-cat">Vapes</span>
+              <strong class="brand-card-name">Juice Box</strong>
+              <span class="brand-card-desc">Bold fruit-forward distillate and terpene vaporizers built for bright everyday flavor.</span>
+              <span class="brand-card-cue">Inspect brand dossier <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+            </span>
+          </button>
+
+          <button type="button" class="brand-card" data-brand="cake-house" data-cats="flower" aria-pressed="false">
+            <span class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/cakehouse-stacked-004.svg" alt="Cake House logo" width="180" height="96" loading="lazy">
+            </span>
+            <span class="brand-card-body">
+              <span class="brand-card-cat">Flower</span>
+              <strong class="brand-card-name">Cake House</strong>
+              <span class="brand-card-desc">Dessert-leaning indoor cultivars selected for frost, nose, and creamy terpene profiles.</span>
+              <span class="brand-card-cue">Inspect brand dossier <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+            </span>
+          </button>
+
+          <button type="button" class="brand-card" data-brand="kandy-shoppe" data-cats="edible" aria-pressed="false">
+            <span class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/Kandy%20Shoppe%20Logo.svg" alt="Kandy Shoppe full color logo" width="180" height="96" loading="lazy">
+            </span>
+            <span class="brand-card-body">
+              <span class="brand-card-cat">Edibles</span>
+              <strong class="brand-card-name">Kandy Shoppe</strong>
+              <span class="brand-card-desc">Playful fruit-forward cannabis candies and sweet confections made in Spokane Valley.</span>
+              <span class="brand-card-cue">Inspect brand dossier <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+            </span>
+          </button>
+
+          <button type="button" class="brand-card" data-brand="snickle-fritz" data-cats="flower preroll" aria-pressed="false">
+            <span class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/SnickleFritz%20-%20Black.svg" alt="Snickle Fritz logo" width="180" height="96" loading="lazy">
+            </span>
+            <span class="brand-card-body">
+              <span class="brand-card-cat">Flower · Pre-Rolls</span>
+              <strong class="brand-card-name">Snickle Fritz</strong>
+              <span class="brand-card-desc">Approachable everyday Washington flower and pre-rolls with reliable value and consistency.</span>
+              <span class="brand-card-cue">Inspect brand dossier <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+            </span>
+          </button>
+
+          <button type="button" class="brand-card" data-brand="hot-shotz" data-cats="beverage" aria-pressed="false">
+            <span class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/Hotshotz%20Black.svg" alt="Hot Shotz logo" width="180" height="96" loading="lazy">
+            </span>
+            <span class="brand-card-body">
+              <span class="brand-card-cat">Beverages</span>
+              <strong class="brand-card-name">Hot Shotz</strong>
+              <span class="brand-card-desc">Fast-acting infused cannabis beverages crafted for social sessions and clean refreshment.</span>
+              <span class="brand-card-cue">Inspect brand dossier <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+            </span>
+          </button>
+
+          <button type="button" class="brand-card" data-brand="eluzion" data-cats="flower" aria-pressed="false">
+            <span class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/28Eluzion%20Blue.png" alt="Eluzion full color logo" width="180" height="96" loading="lazy">
+            </span>
+            <span class="brand-card-body">
+              <span class="brand-card-cat">Flower</span>
+              <strong class="brand-card-name">Eluzion</strong>
+              <span class="brand-card-desc">Select indoor exotic genetics curated for elevated aroma and visual bag appeal.</span>
+              <span class="brand-card-cue">Inspect brand dossier <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+            </span>
+          </button>
+
+          <button type="button" class="brand-card" data-brand="firecracker" data-cats="preroll" aria-pressed="false">
+            <span class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/Firecracker%20Full%20Color.svg" alt="Firecracker full color logo" width="180" height="96" loading="lazy">
+            </span>
+            <span class="brand-card-body">
+              <span class="brand-card-cat">Pre-Rolls</span>
+              <strong class="brand-card-name">Firecracker</strong>
+              <span class="brand-card-desc">High-energy infused pre-rolls rolled for bold potency and slow, even burn.</span>
+              <span class="brand-card-cue">Inspect brand dossier <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Find Our Products Near You — Embedded Interactive Leaflet WA Map -->
+    <section class="locator-section" id="find-us" aria-labelledby="find-us-heading">
+      <div class="container">
+        <div class="locator-head">
+          <div class="section-head">
+            <h2 id="find-us-heading">Find our products near you</h2>
+            <p class="section-sub">388+ licensed Washington retailers carrying the Phat Panda family of brands. Click any pin or filter by region to inspect store hours and directions.</p>
+          </div>
+          <a class="btn-outline-dark" href="/retailers.html">Open full-screen map &#8599;</a>
+        </div>
+
+        <div class="locator-frame">
+          <aside class="locator-sidebar" aria-label="Washington dispensary list">
+            <div class="locator-controls">
+              <div class="search-wrap">
+                <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <label class="sr-only" for="search">Search by city, ZIP, or dispensary</label>
+                <input id="search" type="search" placeholder="Search by city, ZIP, or dispensary..." autocomplete="off">
+                <button type="button" id="search-clear" class="search-clear" aria-label="Clear search" hidden>Clear</button>
+              </div>
+
+              <div class="region-filters" id="region-filters" role="group" aria-label="Filter retailers by Washington region">
+                <button type="button" class="is-active" data-region="all" aria-pressed="true">All regions</button>
+                <button type="button" data-region="Seattle" aria-pressed="false">Seattle metro</button>
+                <button type="button" data-region="Vancouver" aria-pressed="false">SW Washington</button>
+                <button type="button" data-region="Tri" aria-pressed="false">Tri-Cities</button>
+                <button type="button" data-region="Spokane" aria-pressed="false">Spokane / East</button>
+                <button type="button" data-region="Tacoma" aria-pressed="false">Tacoma / Olympia</button>
+              </div>
+
+              <div class="locator-count tabular"><strong id="count">0</strong> licensed WA retailers</div>
+            </div>
+
+            <div class="locator-results" id="results" aria-live="polite">
+              <div class="locator-empty">Loading 388+ Washington retail partners…</div>
+            </div>
+          </aside>
+
+          <div class="locator-map-wrap">
+            <div id="map" role="region" aria-label="Interactive Washington State dispensary map"></div>
+            <div class="map-zoom-pill" aria-hidden="true">Use +/- to zoom</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Awards & In the Press -->
+    <section class="recognition-section" id="awards" aria-labelledby="awards-heading">
+      <div class="container recognition-grid">
+        <div class="awards-col">
+          <div class="section-head">
+            <h2 id="awards-heading">Awards &amp; verified milestones</h2>
+            <p class="section-sub">Seven years at the top of Washington sales alongside Cup-winning extraction and cultivation honors.</p>
+          </div>
+
+          <ol class="awards-ledger tabular">
+            <li>
+              <span class="award-year">Apr 2026</span>
+              <div class="award-detail">
+                <strong>Dabstract Live Resin · Spring Drop</strong>
+                <p>Single-source fresh-frozen release: Pineapple Mintz, Tropical Trifle, Blueberry Pancakes, and Apple Tartz.</p>
+              </div>
+            </li>
+            <li>
+              <span class="award-year">2019–2025</span>
+              <div class="award-detail">
+                <strong>#1 WA Producer</strong>
+                <p>Seven consecutive years as Washington’s top-selling Tier-3 cannabis producer.</p>
+              </div>
+            </li>
+            <li>
+              <span class="award-year">2020</span>
+              <div class="award-detail">
+                <strong>Inlander Best of NW</strong>
+                <p>Reader-voted Best Cannabis Brand across the Inland Northwest.</p>
+              </div>
+            </li>
+            <li>
+              <span class="award-year">2019</span>
+              <div class="award-detail">
+                <strong>High Times Cannabis Cup</strong>
+                <p>Seattle 1st Place Vape Pens — Dabstract Orange Zkittlez.</p>
+              </div>
+            </li>
+            <li>
+              <span class="award-year">2019</span>
+              <div class="award-detail">
+                <strong>Seattle Cannabis Cup</strong>
+                <p>3rd Place Non-Solvent Hash — Point Break Live Rosin.</p>
+              </div>
+            </li>
+            <li>
+              <span class="award-year">2018</span>
+              <div class="award-detail">
+                <strong>DOPE Cup Washington</strong>
+                <p>Best Infused Pre-Roll &amp; Most Potent Flower (GMO).</p>
+              </div>
+            </li>
+            <li>
+              <span class="award-year">2018</span>
+              <div class="award-detail">
+                <strong>DOPE Cup — Dabstract</strong>
+                <p>6 DOPE Cup placements (incl. 1st Live Resin &amp; 1st Distillate).</p>
+              </div>
+            </li>
+            <li>
+              <span class="award-year">2018</span>
+              <div class="award-detail">
+                <strong>Green Entrepreneur 100</strong>
+                <p>Rob McKinley named to inaugural class of cannabis industry leaders.</p>
+              </div>
+            </li>
+            <li>
+              <span class="award-year">2018</span>
+              <div class="award-detail">
+                <strong>High Times 100</strong>
+                <p>Recognized among the Most Influential People in Cannabis.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <aside class="press-col" id="press" aria-labelledby="press-heading">
+          <div class="section-head">
+            <h2 id="press-heading">In the press</h2>
+            <p class="section-sub">Independent trade features, facility tours, and community medical-access dispatches.</p>
+          </div>
+
+          <ul class="press-ledger">
+            <li>
+              <a href="https://mgmagazine.com/press-releases/phat-panda-partners-with-sweetleaf-collective-501-3c-to-help-low-income-terminally-ill-patients-get-access-to-medical-cannabis/" target="_blank" rel="noopener">
+                <span class="press-meta tabular">mg Magazine · 2023</span>
+                <strong>Phat Panda x Sweetleaf Collective 501(c)(3) — Free Medical Cannabis for Veterans &amp; Patients</strong>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.marijuanaventure.com/women-to-watch-katrina-mckinley/" target="_blank" rel="noopener">
+                <span class="press-meta tabular">Marijuana Venture · 2024</span>
+                <strong>Women to Watch: Katrina McKinley</strong>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/watch?v=rajSGqSUxFk" target="_blank" rel="noopener">
+                <span class="press-meta tabular">Lowtemp Industries · 2025</span>
+                <strong>Facility Tour — Washington’s Largest Tier-3 Producer</strong>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.cannabisbusinesstimes.com/packaging-branding/marketing-your-cannabis-business/news/15703496/phat-pandas-co-founders-share-how-they-got-to-no-1-in-washingtons-marijuana-marketplace" target="_blank" rel="noopener">
+                <span class="press-meta">Cannabis Business Times</span>
+                <strong>Co-Founders Share How They Got to No. 1 in Washington’s Marketplace</strong>
+              </a>
+            </li>
+            <li>
+              <a href="https://hightimes.com/culture/the-winners-of-the-high-times-100/" target="_blank" rel="noopener">
+                <span class="press-meta">High Times 100</span>
+                <strong>The Winners of the High Times 100 Most Influential People in Cannabis</strong>
+              </a>
+            </li>
+            <li>
+              <a href="https://mgretailer.com/business/growing-horticulture/phat-panda-has-created-the-perfect-marijuana-strain-factory/" target="_blank" rel="noopener">
+                <span class="press-meta">MG Retailer</span>
+                <strong>Phat Panda Has Created the Perfect Marijuana Strain Factory</strong>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.spokesman.com/stories/2021/mar/15/qa-katrina-mckinley-coo-of-grow-op-farms-in-spokan/" target="_blank" rel="noopener">
+                <span class="press-meta tabular">The Spokesman-Review</span>
+                <strong>Q&amp;A with Katrina McKinley, COO of Grow Op Farms in Spokane Valley</strong>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.marijuanaventure.com/panda-monium/" target="_blank" rel="noopener">
+                <span class="press-meta">Marijuana Venture</span>
+                <strong>Panda-Monium: Inside Washington’s First Million-Dollar Cannabis Month</strong>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/watch?v=vWxKpn-pNRo" target="_blank" rel="noopener">
+                <span class="press-meta">Canna Cribs</span>
+                <strong>Inside the 60,000+ Sq Ft Grow Op Farms Spokane Facility</strong>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.cannabistech.com/articles/inside-phat-panda/" target="_blank" rel="noopener">
+                <span class="press-meta">Cannabis Tech</span>
+                <strong>Inside Phat Panda — A Sophisticated Seed-to-Sale Operation</strong>
+              </a>
+            </li>
+          </ul>
+
+          <div class="press-links-bar">
+            <a class="btn-outline-dark" href="/press.html">Open Press Kit &#8599;</a>
+            <a class="btn-outline-dark" href="/news/">Newsroom Archive &#8599;</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 6. Powered by Bamboo -->
+    <section class="bamboo-section" id="tech" aria-labelledby="tech-heading">
+      <div class="container bamboo-grid">
+        <div class="bamboo-main">
+          <div class="section-head section-head--light">
+            <h2 id="tech-heading">Powered by Bamboo</h2>
+            <p class="section-sub">Running 12 brands across 388+ Washington retail accounts and multi-state facilities on purpose-built cannabis infrastructure from <a class="text-link-light" href="https://getbamboo.com" target="_blank" rel="noopener">getbamboo.com</a>.</p>
+          </div>
+
+          <div class="bamboo-tabs" role="tablist" aria-label="Bamboo software modules">
+            <button type="button" class="bamboo-tab is-active" role="tab" id="tab-trace" aria-selected="true" aria-controls="panel-trace" tabindex="0" data-bamboo="trace">Bamboo Trace</button>
+            <button type="button" class="bamboo-tab" role="tab" id="tab-sales" aria-selected="false" aria-controls="panel-sales" tabindex="-1" data-bamboo="sales">Bamboo Sales</button>
+            <button type="button" class="bamboo-tab" role="tab" id="tab-cart" aria-selected="false" aria-controls="panel-cart" tabindex="-1" data-bamboo="cart">Smart Cart AI</button>
+            <button type="button" class="bamboo-tab" role="tab" id="tab-portal" aria-selected="false" aria-controls="panel-portal" tabindex="-1" data-bamboo="portal">Bamboo Portal</button>
+          </div>
+
+          <div class="bamboo-panel" id="panel-trace" role="tabpanel" aria-labelledby="tab-trace">
+            <h3>Bamboo Trace</h3>
+            <p>Real-time seed-to-sale compliance synced across BioTrack, Metrc, and CCRS—tracking every mother plant, harvest room, extraction lot, and wholesale transfer across state lines.</p>
+            <ul class="bamboo-specs">
+              <li>BioTrack, Metrc &amp; CCRS compliance synchronization</li>
+              <li>Live harvest room, batch, and lab-test inventory</li>
+              <li>Multi-state regulatory readiness (WA, CA, MA, MD, MO)</li>
+            </ul>
+          </div>
+
+          <div class="bamboo-panel" id="panel-sales" role="tabpanel" aria-labelledby="tab-sales" hidden>
+            <h3>Bamboo Sales</h3>
+            <p>B2B retailer CRM and live wholesale menus giving 388+ Washington retail accounts direct visibility into fresh drops, case availability, and delivery status.</p>
+            <ul class="bamboo-specs">
+              <li>Live wholesale menu across all 12 house brands</li>
+              <li>Store-level replenishment insights for field reps</li>
+              <li>Unified buyer account history and order tracking</li>
+            </ul>
+          </div>
+
+          <div class="bamboo-panel" id="panel-cart" role="tabpanel" aria-labelledby="tab-cart" hidden>
+            <h3>Smart Cart AI</h3>
+            <p>AI-powered order drafting built from verified dispensary purchase history so retail buyers restock top-moving Phat Panda and Dabstract SKUs in seconds.</p>
+            <ul class="bamboo-specs">
+              <li>Automated reorder suggestions from store sell-through</li>
+              <li>Category-balanced carts spanning flower, extracts &amp; edibles</li>
+              <li>Faster buyer turnaround for high-volume WA dispensaries</li>
+            </ul>
+          </div>
+
+          <div class="bamboo-panel" id="panel-portal" role="tabpanel" aria-labelledby="tab-portal" hidden>
+            <h3>Bamboo Portal</h3>
+            <p>Single sign-on across multi-state licenses and unified billing—connecting cultivation, extraction, culinary, packaging, and finance in one operating desk.</p>
+            <ul class="bamboo-specs">
+              <li>Single sign-on across WA, CA, and MA licenses</li>
+              <li>Unified invoicing, manifests, and payment workflows</li>
+              <li>Centralized visibility across Grow Op Farms</li>
+            </ul>
+          </div>
+        </div>
+
+        <aside class="bamboo-quote-card">
+          <blockquote>
+            <p>“Bamboo has helped streamline the sales operation, allowing my team and I to focus more on the branding and cultivation side of the business.”</p>
+            <footer>— Rob McKinley, Co-Founder, Phat Panda</footer>
+          </blockquote>
+          <a class="btn-primary-green" href="https://getbamboo.com" target="_blank" rel="noopener">Explore Bamboo &#8599;</a>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 7. Join the Panda Family -->
+    <section class="join-band" id="careers" aria-labelledby="careers-heading">
+      <div class="container join-inner">
+        <div class="join-copy">
+          <h2 id="careers-heading">JOIN THE PANDA FAMILY</h2>
+          <p>Work inside Spokane Valley’s premier indoor cultivation, extraction, culinary, and fulfillment house—or partner with our wholesale desk to carry all 12 brands.</p>
+        </div>
+        <div class="join-actions">
+          <a class="btn-charcoal" href="/careers.html">Join the 850+ Panda Team</a>
+          <a class="btn-outline-charcoal" href="/contact.html">Wholesale &amp; Retail Inquiries</a>
+          <a class="btn-outline-charcoal" href="/brand-guide.html">Brand &amp; Press Assets</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Compliant Charcoal Footer + Monumental Wordmark -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-hq">
+          <img src="/assets/img/logos/PP-WhiteGreen-Wide.svg" alt="Phat Panda" width="76" height="50" loading="lazy">
+          <p class="footer-org">Grow Op Farms · Phat Panda LLC</p>
+          <address class="footer-address">2611 N Woodruff Rd, Spokane Valley, WA 99206</address>
+          <p class="footer-phone tabular">Employee Verification: <a href="tel:+15046122673">+1 (504) 612-2673</a></p>
+        </div>
+
+        <div class="footer-col">
+          <h3>House</h3>
+          <ul>
+            <li><a href="#story">About Us</a></li>
+            <li><a href="#brands">12 Brands</a></li>
+            <li><a href="#find-us">WA Map</a></li>
+            <li><a href="/retailers.html">Full Retailer Map</a></li>
+            <li><a href="#awards">Awards</a></li>
+            <li><a href="#tech">Bamboo</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Resources</h3>
+          <ul>
+            <li><a href="/careers.html">Careers</a></li>
+            <li><a href="/contact.html">Wholesale &amp; Contact</a></li>
+            <li><a href="/brand-guide.html">Brand &amp; Press Assets</a></li>
+            <li><a href="/press.html">Press Kit</a></li>
+            <li><a href="/news/">Newsroom</a></li>
+            <li><a href="https://phatpandadirect.com/" target="_blank" rel="noopener">Shop Direct</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Follow &amp; Compliance</h3>
+          <ul class="footer-social">
+            <li><a href="https://www.instagram.com/phatpanda/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.facebook.com/phatpandastore/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://twitter.com/phatpanda" target="_blank" rel="noopener">X (Twitter)</a></li>
+            <li><a href="https://www.youtube.com/channel/UCqo7FtH5laZXTYvu8_jVYcw" target="_blank" rel="noopener">YouTube</a></li>
+          </ul>
+          <button type="button" class="btn-preview-gate" id="preview-gate">Preview 21+ Gate</button>
+        </div>
+      </div>
+
+      <div class="footer-legal">
+        <p class="wac-warning">Warning: This product has intoxicating effects and may be habit forming. Marijuana can impair concentration, coordination, and judgment. Do not operate a vehicle or machinery under the influence of this drug. There may be health risks associated with consumption of this product. For use only by adults 21 and older. Keep out of the reach of children. Marijuana products may be purchased by persons 21 years of age or older. WAC 314-55-155(5)</p>
+        <p class="footer-copy tabular">&copy; <span id="copyright-year">2026</span> Phat Panda LLC. All rights reserved.</p>
+      </div>
+    </div>
+
+    <div class="footer-wordmark-wrap" aria-hidden="true">
+      <div class="footer-wordmark">PHAT PANDA</div>
+    </div>
+  </footer>
+
+  <!-- 21+ Age Gate Modal -->
+  <div class="age-gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" hidden>
+    <div class="gate-backdrop"></div>
+    <div class="gate-card">
+      <img src="/assets/img/logos/PP-BlackGreen-Wide.svg" alt="Phat Panda" class="gate-logo" width="76" height="50">
+      <h2 id="gate-title">ARE YOU 21 OR OLDER?</h2>
+      <p class="gate-copy">You must be 21 years of age or older to view Phat Panda brand materials. Please confirm your age to continue.</p>
+      <div class="gate-actions">
+        <button type="button" id="g-yes" class="btn-primary-green">Yes, I am 21+</button>
+        <button type="button" id="g-no" class="btn-outline-dark">No, Exit Site</button>
+      </div>
+      <p class="gate-wac">Warning: This product has intoxicating effects and may be habit forming. Marijuana can impair concentration, coordination, and judgment. Do not operate a vehicle or machinery under the influence of this drug. There may be health risks associated with consumption of this product. For use only by adults 21 and older. Keep out of the reach of children. Marijuana products may be purchased by persons 21 years of age or older. WAC 314-55-155(5)</p>
     </div>
   </div>
-</footer>
-<a href="#top" class="totop" id="totop" aria-label="Back to top">↑</a>
-<script>
-(function(){
-  var nav=document.getElementById('nav'),burger=document.getElementById('burger'),links=document.getElementById('nav-links'),totop=document.getElementById('totop');
-  window.addEventListener('scroll', function(){
-    var y=window.scrollY;
-    nav && nav.classList.toggle('is-pinned', y>40);
-    totop && totop.classList.toggle('is-on', y>600);
-  }, {passive:true});
-  burger && burger.addEventListener('click', function(){
-    var open=links.classList.toggle('is-open');
-    burger.classList.toggle('is-open', open);
-  });
-  document.querySelectorAll('.nav-links a').forEach(function(a){
-    a.addEventListener('click', function(){ links.classList.remove('is-open'); burger && burger.classList.remove('is-open'); });
-  });
-  var chips=document.querySelectorAll('.brands-filters button');
-  var cards=document.querySelectorAll('.brand-card');
-  chips.forEach(function(c){
-    c.addEventListener('click', function(){
-      chips.forEach(function(x){ x.classList.remove('is-active'); });
-      c.classList.add('is-active');
-      var f=c.dataset.f;
-      cards.forEach(function(card){
-        var cats=(card.dataset.cat||'').split(/\s+/);
-        card.classList.toggle('is-hidden', f!=='all' && cats.indexOf(f)===-1);
-      });
-    });
-  });
-  var yr=document.getElementById('yr');
-  if (yr) yr.textContent = new Date().getFullYear();
-})();
-</script>
 
-<script>
-(function(){
-  var imgs = document.querySelectorAll('.hero-bg-img');
-  var dots = document.querySelectorAll('.hero-bg-dot');
-  var heds = document.querySelectorAll('.hero-h');
-  var label = document.getElementById('hero-strain-name');
-  var names = ['White Runtz','Wedding Cake','Lust','Beef Cake'];
-  var idx = 0, n = imgs.length, auto;
-  function show(i){
-    imgs.forEach(function(im, k){ im.classList.toggle('is-active', k === i); });
-    dots.forEach(function(d, k){ d.classList.toggle('is-active', k === i); });
-    heds.forEach(function(h, k){ h.classList.toggle('is-active', k === i); });
-    if (label) label.textContent = names[i];
-    idx = i;
-  }
-  function next(){ show((idx + 1) % n); }
-  dots.forEach(function(d){
-    d.addEventListener('click', function(){ show(+d.dataset.i); clearInterval(auto); auto = setInterval(next, 6500); });
-  });
-  auto = setInterval(next, 6500);
-})();
-</script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="/assets/js/concept-10.js"></script>
 </body>
 </html>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                     
