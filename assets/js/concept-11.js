@@ -53,61 +53,6 @@
     });
   }
 
-  /* ---------- 4-Room Spokane Valley Cultivation Switcher ---------- */
-  function initRoomSwitcher() {
-    const buttons = document.querySelectorAll('.room-btn[data-room]');
-    const imgEl = document.getElementById('room-image');
-    const titleEl = document.getElementById('room-title');
-    const noteEl = document.getElementById('room-note');
-    if (!buttons.length || !imgEl || !titleEl || !noteEl) return;
-
-    const ROOMS = [
-      {
-        src: '/assets/img/hero/room-1-white-runtz.jpg',
-        alt: 'White Runtz flowering canopy inside Spokane Valley Room 1',
-        title: 'Room 01 · White Runtz',
-        note: 'High-density LED flowering bay producing resin-heavy colas for Phat Panda flower and fresh-frozen extraction.'
-      },
-      {
-        src: '/assets/img/hero/room-2-wedding-cake.jpg',
-        alt: 'Wedding Cake indoor cultivation bay inside Spokane Valley Room 2',
-        title: 'Room 02 · Wedding Cake',
-        note: 'Controlled-environment indoor canopy tuned for dense frost structure and sweet vanilla-pepper aromatics.'
-      },
-      {
-        src: '/assets/img/hero/room-3-lust.jpg',
-        alt: 'Lust flowering room inside Spokane Valley Room 3',
-        title: 'Room 03 · Lust',
-        note: 'Small-batch exotic cultivar bay cultivated under full-spectrum fixtures with disciplined canopy pruning.'
-      },
-      {
-        src: '/assets/img/hero/room-4-beef-cake.jpg',
-        alt: 'Beef Cake flowering canopy inside Spokane Valley Room 4',
-        title: 'Room 04 · Beef Cake',
-        note: 'Heavy-yielding Spokane Valley indoor room feeding both flagship flower jars and Dabstract single-source batches.'
-      }
-    ];
-
-    buttons.forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        const idx = Number(btn.getAttribute('data-room'));
-        const room = ROOMS[idx];
-        if (!room) return;
-
-        buttons.forEach(function (b) {
-          const active = b === btn;
-          b.classList.toggle('is-active', active);
-          b.setAttribute('aria-selected', active ? 'true' : 'false');
-        });
-
-        imgEl.src = room.src;
-        imgEl.alt = room.alt;
-        titleEl.textContent = room.title;
-        noteEl.textContent = room.note;
-      });
-    });
-  }
-
   /* ---------- House of 12 Brands Filter & Spotlight ---------- */
   function initBrandsShowcase() {
     const filterButtons = document.querySelectorAll('.filter-pill[data-brand-filter]');
@@ -202,13 +147,13 @@
         desc: 'Crisp, fast-acting infused beverages built for effortless sessions.',
         accolade: 'Pocket-sized cannabis-infused fruit tonics formulated for clean taste and rapid onset.'
       },
-      'eluzion': {
-        logo: '/assets/img/logos/sub-brands/28Eluzion%20Blue.png',
-        alt: 'Eluzion logo',
-        cat: 'Flower',
-        name: 'ELUZION',
-        desc: 'Curated indoor exotic cultivars selected for standout bag appeal and nose.',
-        accolade: 'Limited-phenotype selections pulled from Grow Op Farms’ 800-mother living genetic library.'
+      'pocket-rocket': {
+        logo: '/assets/img/logos/sub-brands/Pocket-Rocket.png',
+        alt: 'Pocket Rocket logo',
+        cat: 'Vapes · Pod System',
+        name: 'POCKET ROCKET',
+        desc: 'Swap the Tank, Keep the Rocket — Phat Panda\'s proprietary reloadable pod system pairing a 280mAh USB-C rechargeable battery with 1g & 2g postless Gas Tank pods.',
+        accolade: 'Engineered with 1.8V–3.2V precision voltage control (0.1V increments), preheat function, digital voltage & battery display, adjustable airflow, pass-through USB-C charging, and 12 signature finishes in a compact 74.3mm × 45mm × 21mm pocket body.'
       },
       'firecracker': {
         logo: '/assets/img/logos/sub-brands/Firecracker%20Full%20Color.svg',
@@ -289,6 +234,9 @@
     const searchEl = document.getElementById('search');
     const countEl = document.getElementById('count');
     const regionBtns = document.querySelectorAll('#region-filters button[data-region]');
+    const geoStatusEl = document.getElementById('geo-status');
+    const geoGpsBtn = document.getElementById('geo-gps-btn');
+    const geoResetBtn = document.getElementById('geo-reset-btn');
 
     if (!mapEl || !resultsEl || !searchEl || !countEl) return;
 
@@ -341,12 +289,43 @@
       return locLine;
     }
 
+    function haversineMiles(lat1, lng1, lat2, lng2) {
+      const toRad = function (deg) { return (deg * Math.PI) / 180; };
+      const R = 3958.8;
+      const dLat = toRad(lat2 - lat1);
+      const dLng = toRad(lng2 - lng1);
+      const a =
+        Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+        Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) *
+        Math.sin(dLng / 2) * Math.sin(dLng / 2);
+      const d = 2 * R * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+      return Math.round(d * 10) / 10;
+    }
+
+    function fetchJsonWithTimeout(url, timeoutMs) {
+      const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      const timer = controller ? setTimeout(function () { controller.abort(); }, timeoutMs) : null;
+      return fetch(url, controller ? { signal: controller.signal } : {})
+        .then(function (res) {
+          if (timer) clearTimeout(timer);
+          if (!res.ok) return null;
+          return res.json();
+        })
+        .catch(function () {
+          if (timer) clearTimeout(timer);
+          return null;
+        });
+    }
+
     let RETAILERS = [];
     let activeRegion = 'all';
     let query = '';
     let activeId = null;
     let map = null;
     let markerLayer = null;
+    let userLocation = null;
+    let userMarker = null;
+    let userInteracted = false;
     const markers = new Map();
 
     function popupHtml(r) {
@@ -354,9 +333,13 @@
       const websiteLink = isSafeHttpUrl(r.website)
         ? '<div class="popup-row"><a href="' + escapeHtml(r.website) + '" target="_blank" rel="noopener">Website</a></div>'
         : '';
+      const distBadge = (userLocation && userLocation.inWA && Number.isFinite(r.distanceMi))
+        ? '<div class="locator-card-dist popup-dist">' + r.distanceMi.toFixed(1) + ' mi</div>'
+        : '';
 
       return (
         '<h4 class="popup-name">' + escapeHtml(r.name) + '</h4>' +
+        distBadge +
         '<p class="popup-addr">' + formatAddressHtml(r) + '</p>' +
         (r.phone ? '<div class="popup-row"><a href="' + telHref + '">' + escapeHtml(r.phone) + '</a></div>' : '') +
         (r.hours ? '<div class="popup-row">' + escapeHtml(r.hours) + '</div>' : '') +
@@ -437,6 +420,10 @@
           const siteHtml = isSafeHttpUrl(r.website)
             ? '<a href="' + escapeHtml(r.website) + '" target="_blank" rel="noopener">Website</a>'
             : '';
+          const showDist = Boolean(userLocation && userLocation.inWA && Number.isFinite(r.distanceMi));
+          const badgeHtml = showDist
+            ? '<span class="locator-card-dist">' + r.distanceMi.toFixed(1) + ' mi</span>'
+            : (!hasCoords ? '<span class="locator-list-badge">Directory only</span>' : '');
 
           return (
             '<div class="locator-card' +
@@ -445,7 +432,7 @@
             '" data-id="' + r.id + '" tabindex="0" role="button">' +
               '<div class="locator-card-top">' +
                 '<h3 class="locator-card-name">' + escapeHtml(r.name) + '</h3>' +
-                (!hasCoords ? '<span class="locator-list-badge">Directory only</span>' : '') +
+                badgeHtml +
               '</div>' +
               '<p class="locator-card-addr">' + formatAddressHtml(r) + '</p>' +
               '<div class="locator-card-meta">' +
@@ -484,7 +471,16 @@
         });
 
         if (activeRegion === 'all' && query === '') {
-          map.setView([47.5, -120.5], 7);
+          if (userLocation && userLocation.inWA && !userInteracted && withCoords.length) {
+            const nearestPts = withCoords.slice(0, 8).map(function (r) { return [r.lat, r.lng]; });
+            nearestPts.push([userLocation.lat, userLocation.lng]);
+            const userBounds = L.latLngBounds(nearestPts);
+            if (userBounds.isValid()) {
+              map.fitBounds(userBounds, { padding: [42, 42], maxZoom: 12 });
+            }
+          } else {
+            map.setView([47.5, -120.5], 7);
+          }
         } else if (withCoords.length) {
           const bounds = L.latLngBounds(withCoords.map(function (r) { return [r.lat, r.lng]; }));
           if (bounds.isValid()) {
@@ -492,6 +488,143 @@
           }
         }
       }
+    }
+
+    function applyUserLocation(loc) {
+      if (!loc || !Number.isFinite(loc.lat) || !Number.isFinite(loc.lng)) return;
+
+      let nearestMi = Infinity;
+      RETAILERS.forEach(function (r) {
+        if (r.lat && r.lng) {
+          r.distanceMi = haversineMiles(loc.lat, loc.lng, r.lat, r.lng);
+          if (r.distanceMi < nearestMi) {
+            nearestMi = r.distanceMi;
+          }
+        } else {
+          r.distanceMi = Infinity;
+        }
+      });
+
+      const regionUpper = String(loc.region || '').trim().toUpperCase();
+      const isInOrNearWA =
+        regionUpper === 'WA' ||
+        regionUpper === 'WASHINGTON' ||
+        (loc.lat >= 45.45 && loc.lat <= 49.08 && loc.lng >= -124.85 && loc.lng <= -116.85) ||
+        nearestMi <= 60;
+
+      userLocation = Object.assign({}, loc, { inWA: isInOrNearWA });
+
+      if (isInOrNearWA) {
+        RETAILERS.sort(function (a, b) {
+          if (a.distanceMi !== b.distanceMi) {
+            return a.distanceMi - b.distanceMi;
+          }
+          return String(a.name || '').localeCompare(String(b.name || ''));
+        });
+
+        RETAILERS.forEach(function (r) {
+          const marker = markers.get(r.id);
+          if (marker) {
+            marker.setPopupContent(popupHtml(r));
+          }
+        });
+
+        if (map) {
+          if (userMarker) {
+            map.removeLayer(userMarker);
+          }
+          const userIcon = L.divIcon({
+            className: '',
+            html: '<div class="pp-user-marker" aria-hidden="true"></div>',
+            iconSize: [18, 18],
+            iconAnchor: [9, 9]
+          });
+          const popupTitle = loc.source === 'gps' ? 'Your exact location' : 'Your approximate location';
+          const popupCity = loc.city ? '<p class="popup-addr">' + escapeHtml(loc.city) + ', WA</p>' : '';
+          userMarker = L.marker([loc.lat, loc.lng], { icon: userIcon, zIndexOffset: 1000 })
+            .bindPopup('<h4 class="popup-name">' + escapeHtml(popupTitle) + '</h4>' + popupCity)
+            .addTo(map);
+        }
+
+        if (geoStatusEl) {
+          geoStatusEl.textContent = loc.source === 'gps'
+            ? 'Closest to your exact GPS location'
+            : 'Closest to ' + (loc.city || 'your area') + ', WA (by IP)';
+        }
+        if (geoResetBtn) {
+          geoResetBtn.hidden = false;
+        }
+      } else {
+        RETAILERS.forEach(function (r) {
+          r.distanceMi = Infinity;
+          const marker = markers.get(r.id);
+          if (marker) {
+            marker.setPopupContent(popupHtml(r));
+          }
+        });
+
+        if (userMarker && map) {
+          map.removeLayer(userMarker);
+          userMarker = null;
+        }
+
+        const place = [loc.city, loc.region].filter(Boolean).join(', ');
+        if (geoStatusEl) {
+          geoStatusEl.textContent = 'Located in ' + (place || 'outside WA') + ' · Showing ' + RETAILERS.length + ' WA retailers';
+        }
+        if (geoResetBtn) {
+          geoResetBtn.hidden = true;
+        }
+      }
+
+      render();
+    }
+
+    function detectUserLocation() {
+      const params = new URLSearchParams(window.location.search);
+      const latParam = params.get('lat');
+      const lngParam = params.get('lng');
+      if (latParam !== null && lngParam !== null && latParam !== '' && lngParam !== '') {
+        const qLat = Number(latParam);
+        const qLng = Number(lngParam);
+        if (Number.isFinite(qLat) && Number.isFinite(qLng)) {
+          return Promise.resolve({
+            lat: qLat,
+            lng: qLng,
+            city: params.get('city') || '',
+            region: params.get('region') || '',
+            source: 'query'
+          });
+        }
+      }
+
+      return fetchJsonWithTimeout('/api/geo', 2000).then(function (data) {
+        if (data && data.ok && Number.isFinite(Number(data.lat)) && Number.isFinite(Number(data.lng))) {
+          return {
+            lat: Number(data.lat),
+            lng: Number(data.lng),
+            city: data.city || '',
+            region: data.region || '',
+            source: 'vercel-ip'
+          };
+        }
+
+        return fetchJsonWithTimeout('https://get.geojs.io/v1/ip/geo.json', 2500).then(function (geo) {
+          if (!geo) return null;
+          const gLat = parseFloat(geo.latitude);
+          const gLng = parseFloat(geo.longitude);
+          if (Number.isFinite(gLat) && Number.isFinite(gLng)) {
+            return {
+              lat: gLat,
+              lng: gLng,
+              city: geo.city || '',
+              region: geo.region || '',
+              source: 'geojs-ip'
+            };
+          }
+          return null;
+        });
+      });
     }
 
     function bootMap(attempts) {
@@ -541,6 +674,14 @@
           });
 
           render();
+
+          detectUserLocation().then(function (loc) {
+            if (loc) {
+              applyUserLocation(loc);
+            } else if (geoStatusEl) {
+              geoStatusEl.textContent = 'Showing ' + RETAILERS.length + ' licensed WA retailers';
+            }
+          });
         })
         .catch(function (err) {
           console.error('Retailer load failed', err);
@@ -549,12 +690,14 @@
     }
 
     searchEl.addEventListener('input', function (e) {
+      userInteracted = true;
       query = e.target.value.trim().toLowerCase();
       render();
     });
 
     regionBtns.forEach(function (btn) {
       btn.addEventListener('click', function () {
+        userInteracted = true;
         regionBtns.forEach(function (b) {
           const active = b === btn;
           b.classList.toggle('is-active', active);
@@ -564,6 +707,61 @@
         render();
       });
     });
+
+    if (geoGpsBtn) {
+      geoGpsBtn.addEventListener('click', function () {
+        if (!navigator.geolocation) {
+          if (geoStatusEl) {
+            geoStatusEl.textContent = 'Exact GPS is unavailable in this browser.';
+          }
+          return;
+        }
+        if (geoStatusEl) {
+          geoStatusEl.textContent = 'Requesting exact GPS location…';
+        }
+        geoGpsBtn.disabled = true;
+
+        navigator.geolocation.getCurrentPosition(
+          function (pos) {
+            geoGpsBtn.disabled = false;
+            userInteracted = false;
+            applyUserLocation({
+              lat: pos.coords.latitude,
+              lng: pos.coords.longitude,
+              city: '',
+              region: '',
+              source: 'gps'
+            });
+          },
+          function () {
+            geoGpsBtn.disabled = false;
+            if (geoStatusEl) {
+              geoStatusEl.textContent = 'GPS permission denied — showing WA view.';
+            }
+          },
+          { enableHighAccuracy: false, timeout: 8000, maximumAge: 300000 }
+        );
+      });
+    }
+
+    if (geoResetBtn) {
+      geoResetBtn.addEventListener('click', function () {
+        userInteracted = true;
+        query = '';
+        searchEl.value = '';
+        activeRegion = 'all';
+        regionBtns.forEach(function (b) {
+          const active = b.getAttribute('data-region') === 'all';
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+        render();
+        if (map) {
+          map.setView([47.5, -120.5], 7);
+        }
+        geoResetBtn.hidden = true;
+      });
+    }
 
     bootMap(0);
   }
@@ -674,7 +872,6 @@
   /* ---------- Boot ---------- */
   function init() {
     initMobileNav();
-    initRoomSwitcher();
     initBrandsShowcase();
     initLocator();
     initBambooTabs();
