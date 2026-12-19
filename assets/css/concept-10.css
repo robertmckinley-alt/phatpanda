@@ -575,33 +575,28 @@ button {
   color: var(--ink);
 }
 
-.story-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
-  gap: 28px;
-  align-items: start;
-}
-
-.founders-stack {
+.founders-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
+  gap: 28px;
+  margin-top: 32px;
 }
 
 .founder-card {
   margin: 0;
   background: var(--bg-white);
   border: 1px solid var(--border-ink);
-  box-shadow: 4px 4px 0 var(--bg-charcoal);
-  display: flex;
-  flex-direction: column;
+  box-shadow: 4px 4px 0 var(--phat-green);
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  align-items: stretch;
 }
 
 .founder-photo-wrap {
   aspect-ratio: 1 / 1;
   overflow: hidden;
   background: var(--bg-sage);
-  border-bottom: 1px solid var(--border-ink);
+  border-right: 1px solid var(--border-ink);
 }
 
 .founder-photo-wrap img {
@@ -616,136 +611,26 @@ button {
 }
 
 .founder-card figcaption {
-  padding: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .founder-card strong {
   display: block;
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: 15px;
+  font-size: 16px;
   color: var(--ink);
-  margin-bottom: 6px;
+  margin-bottom: 8px;
 }
 
 .founder-card p {
   margin: 0;
   font-size: 14px;
-  line-height: 1.5;
+  line-height: 1.55;
   color: var(--ink-muted);
-}
-
-.rooms-showcase {
-  background: var(--bg-white);
-  border: 1px solid var(--border-ink);
-  box-shadow: 5px 5px 0 var(--phat-green);
-  padding: 20px;
-}
-
-.rooms-header {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
-  flex-wrap: wrap;
-  margin-bottom: 14px;
-}
-
-.rooms-header h3 {
-  margin: 0;
-  font-family: var(--font-display);
-  font-weight: 900;
-  font-size: 19px;
-  color: var(--ink);
-}
-
-.rooms-spec {
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  color: var(--deep-green);
-}
-
-.room-stage {
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-  border: 1px solid var(--border-ink);
-  background: var(--bg-charcoal);
-}
-
-.room-stage img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.room-caption-bar {
-  padding: 14px 0 16px;
-  border-bottom: 1px solid var(--border-soft);
-}
-
-.room-caption-bar strong {
-  display: block;
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 16px;
-  color: var(--ink);
-  margin-bottom: 4px;
-}
-
-.room-caption-bar p {
-  margin: 0;
-  font-size: 14px;
-  color: var(--ink-muted);
-}
-
-.room-selector {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 10px;
-  margin-top: 14px;
-}
-
-.room-btn {
-  text-align: left;
-  padding: 10px 12px;
-  border: 1px solid var(--border-ink);
-  background: var(--bg-paper);
-  color: var(--ink);
-  transition: background-color 0.14s ease;
-}
-
-.room-btn:hover {
-  background: var(--bg-sage);
-}
-
-.room-btn.is-active {
-  background: var(--phat-green);
-  color: var(--ink-black);
-  box-shadow: 2px 2px 0 var(--bg-charcoal);
-}
-
-.room-btn-num {
-  display: block;
-  font-family: var(--font-display);
-  font-weight: 900;
-  font-size: 11px;
-  letter-spacing: 0.05em;
-  color: var(--deep-green);
-  margin-bottom: 2px;
-}
-
-.room-btn.is-active .room-btn-num {
-  color: var(--ink-black);
-}
-
-.room-btn-label {
-  display: block;
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 13px;
 }
 
 /* 3. CENTERPIECE — House of 12 Brands */
@@ -1096,7 +981,7 @@ button {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .region-filters button {
@@ -1119,6 +1004,53 @@ button {
   background: var(--phat-green);
   color: var(--ink-black);
   font-weight: 800;
+}
+
+.geo-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+  background: var(--bg-sage);
+  border: 1px solid var(--border-soft);
+}
+
+.geo-status {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.geo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.geo-btn {
+  padding: 5px 10px;
+  background: var(--bg-white);
+  color: var(--ink);
+  border: 1px solid var(--border-ink);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.geo-btn:hover {
+  background: var(--phat-green);
+  color: var(--ink-black);
+}
+
+.geo-btn--reset {
+  background: var(--bg-paper);
 }
 
 .locator-count {
@@ -1183,6 +1115,26 @@ button {
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--ink-muted);
+}
+
+.locator-card-dist,
+.popup-dist {
+  display: inline-block;
+  flex-shrink: 0;
+  padding: 2px 7px;
+  background: var(--bg-sage);
+  color: var(--deep-green);
+  border: 1px solid var(--border-soft);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.locator-card.is-active .locator-card-dist {
+  background: var(--bg-white);
 }
 
 .locator-card-addr {
@@ -1269,6 +1221,28 @@ button {
   transform: scale(1.12);
 }
 
+.pp-user-marker {
+  position: relative;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #1D4ED8;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 6px rgba(35, 31, 32, 0.45), 0 0 0 1px var(--bg-charcoal);
+}
+
+.pp-user-marker::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  transform: translate(-50%, -50%);
+}
+
 .leaflet-popup-content-wrapper {
   background: var(--bg-paper);
   color: var(--ink);
@@ -1294,6 +1268,18 @@ button {
   font-weight: 900;
   font-size: 14px;
   color: var(--ink);
+}
+
+.popup-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.popup-head .popup-name {
+  margin: 0;
 }
 
 .popup-addr {
@@ -1848,9 +1834,19 @@ button {
   }
 }
 
+@media (max-width: 1100px) {
+  .founder-card {
+    grid-template-columns: 1fr;
+  }
+
+  .founder-photo-wrap {
+    border-right: 0;
+    border-bottom: 1px solid var(--border-ink);
+  }
+}
+
 @media (max-width: 960px) {
   .hero-split,
-  .story-grid,
   .recognition-grid,
   .bamboo-grid {
     grid-template-columns: 1fr;
@@ -1886,6 +1882,12 @@ button {
 
   .footer-grid {
     grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 860px) {
+  .founders-grid {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -1934,14 +1936,6 @@ button {
     grid-column: 1 / -1;
     border-right: 0;
     border-bottom: 0;
-  }
-
-  .founders-stack {
-    grid-template-columns: 1fr;
-  }
-
-  .room-selector {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .brand-dossier {
