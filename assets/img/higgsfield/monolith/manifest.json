@@ -1,0 +1,34 @@
+{
+  "monolith.heroPoster": {
+    "localPath": "/assets/img/higgsfield/monolith/hero-poster.png",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064326_4ed383bd-b602-4ac8-8fce-454b690bc83a.png",
+    "model": "soul_cinematic",
+    "jobId": "4ed383bd-b602-4ac8-8fce-454b690bc83a",
+    "bytes": 2337958,
+    "format": "png"
+  },
+  "monolith.heroVideo": {
+    "localPath": "/assets/img/higgsfield/monolith/hero-loop.mp4",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_065133_aa670e99-7aff-4a57-ac44-70e6c0f52027.mp4",
+    "model": "seedance_2_5",
+    "jobId": "aa670e99-7aff-4a57-ac44-70e6c0f52027",
+    "bytes": 933389,
+    "format": "mp4"
+  },
+  "monolith.resinMonolith": {
+    "localPath": "/assets/img/higgsfield/monolith/resin-monolith.png",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064333_d952e941-6734-4489-9995-1e9833d94bd8.png",
+    "model": "soul_cinematic",
+    "jobId": "d952e941-6734-4489-9995-1e9833d94bd8",
+    "bytes": 2202154,
+    "format": "png"
+  },
+  "monolith.campusDusk": {
+    "localPath": "/assets/img/higgsfield/monolith/campus-dusk.png",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064343_1b90ce4b-3a1b-43af-b931-e9e104b77291.png",
+    "model": "soul_location",
+    "jobId": "1b90ce4b-3a1b-43af-b931-e9e104b77291",
+    "bytes": 2333819,
+    "format": "png"
+  }
+}
