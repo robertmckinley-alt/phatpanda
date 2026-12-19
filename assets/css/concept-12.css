@@ -439,11 +439,11 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, dt, figure, blockquote {
   color: var(--ink);
 }
 
-/* Story & Spokane Valley Facility Section */
+/* Story & Leadership Section */
 .story-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
-  gap: clamp(32px, 4.5vw, 64px);
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 48px;
   align-items: start;
 }
 
@@ -483,7 +483,6 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, dt, figure, blockquote {
 }
 
 .founders-pair {
-  margin-top: 24px;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
@@ -494,6 +493,8 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, dt, figure, blockquote {
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   overflow: hidden;
+  display: flex;
+  flex-direction: column;
 }
 .founder-photo {
   aspect-ratio: 1 / 1;
@@ -510,75 +511,21 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, dt, figure, blockquote {
   object-position: center 35%;
 }
 .founder-card figcaption {
-  padding: 12px 14px;
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--ink);
+  padding: 16px;
   border-top: 1px solid var(--border);
+  display: grid;
+  gap: 6px;
 }
-
-.facility-viewer {
-  background: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  padding: 20px;
-  box-shadow: var(--shadow-subtle);
-}
-
-.room-stage {
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  border: 1px solid var(--border);
-  aspect-ratio: 16 / 10;
-  background: var(--surface);
-}
-.room-stage img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.room-controls {
-  margin-top: 16px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-
-.room-btn {
-  padding: 9px 15px;
-  border-radius: 999px;
-  border: 1px solid var(--border);
-  background: var(--bg);
-  color: var(--ink-secondary);
+.founder-name {
   font-size: 14px;
-  font-weight: 600;
-  transition: all 0.16s ease;
-}
-.room-btn:hover {
-  border-color: var(--ink);
-  color: var(--ink);
-}
-.room-btn.is-active {
-  background: var(--surface-tint);
-  color: var(--green-text);
-  border-color: var(--green-text);
-}
-
-.room-meta {
-  margin-top: 16px;
-  padding-top: 16px;
-  border-top: 1px solid var(--border);
-}
-.room-title {
-  font-size: 17px;
   font-weight: 700;
+  line-height: 1.35;
   color: var(--ink);
 }
-.room-note {
-  margin-top: 6px;
-  font-size: 14px;
+.founder-bio {
+  font-size: 13.5px;
   line-height: 1.55;
+  font-weight: 400;
   color: var(--ink-secondary);
 }
 
@@ -904,6 +851,53 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, dt, figure, blockquote {
   font-weight: 700;
 }
 
+.geo-bar {
+  margin-top: 10px;
+  padding: 9px 11px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.geo-status {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--ink);
+  flex: 1 1 160px;
+}
+.geo-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.geo-btn {
+  padding: 5px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  transition: border-color 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+}
+.geo-btn:hover:not(:disabled) {
+  border-color: var(--green-text);
+  background: var(--surface-tint);
+  color: var(--green-text);
+}
+.geo-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
 .locator-results {
   flex: 1;
   min-height: 0;
@@ -945,6 +939,22 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, dt, figure, blockquote {
   font-weight: 600;
   color: var(--ink-secondary);
   white-space: nowrap;
+}
+
+.locator-card-dist {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--surface-tint);
+  border: 1px solid rgba(47, 107, 23, 0.22);
+  color: var(--green-text);
+  font-size: 11.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .locator-card-addr {
@@ -1025,6 +1035,29 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, dt, figure, blockquote {
   transform: scale(1.22);
   background: var(--green-text);
   color: #FFFFFF;
+}
+
+.pp-user-marker {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #1D4ED8;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 6px rgba(17, 17, 17, 0.34), 0 0 0 1px rgba(17, 17, 17, 0.22);
+}
+
+.popup-dist {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--surface-tint);
+  border: 1px solid rgba(47, 107, 23, 0.22);
+  color: var(--green-text);
+  font-size: 11.5px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
 }
 
 .leaflet-popup-content-wrapper {
@@ -1497,9 +1530,6 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, dt, figure, blockquote {
   .hero-grid {
     grid-template-columns: 1fr;
   }
-  .story-grid {
-    grid-template-columns: 1fr;
-  }
   .brands-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1508,6 +1538,12 @@ h1, h2, h3, h4, p, ul, ol, dl, dd, dt, figure, blockquote {
   }
   .locator-frame {
     grid-template-columns: 340px minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 960px) {
+  .story-grid {
+    grid-template-columns: 1fr;
   }
 }
 
