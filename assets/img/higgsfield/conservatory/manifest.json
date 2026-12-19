@@ -1,0 +1,34 @@
+{
+  "conservatory.hero": {
+    "localPath": "/assets/img/higgsfield/conservatory/hero-conservatory.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064334_317f207c-1695-4312-90d1-df9e8d4f8a1f.webp",
+    "model": "gpt_image_2_6",
+    "jobId": "317f207c-1695-4312-90d1-df9e8d4f8a1f",
+    "bytes": 6333244,
+    "format": "webp"
+  },
+  "conservatory.botanicalMacro": {
+    "localPath": "/assets/img/higgsfield/conservatory/botanical-macro.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_071048_0877a6c4-c159-47fc-8657-119ae6043b82.webp",
+    "model": "gpt_image_2_6",
+    "jobId": "0877a6c4-c159-47fc-8657-119ae6043b82",
+    "bytes": 564714,
+    "format": "webp"
+  },
+  "conservatory.extractionGlass": {
+    "localPath": "/assets/img/higgsfield/conservatory/extraction-glass.png",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064354_f016244b-24f2-4ffe-a2b8-2b3f906352b9.png",
+    "model": "soul_cinematic",
+    "jobId": "f016244b-24f2-4ffe-a2b8-2b3f906352b9",
+    "bytes": 3291182,
+    "format": "png"
+  },
+  "conservatory.atelierCuring": {
+    "localPath": "/assets/img/higgsfield/conservatory/atelier-curing.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064404_e6326434-38d6-48cd-b241-099af4f3adeb.webp",
+    "model": "gpt_image_2_6",
+    "jobId": "e6326434-38d6-48cd-b241-099af4f3adeb",
+    "bytes": 6079330,
+    "format": "webp"
+  }
+}
