@@ -1,0 +1,29 @@
+{
+  "almanac.heroSpokaneValley": {
+    "localPath": "/assets/img/higgsfield/almanac/hero-spokane-valley.png",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064325_0f155efd-69ca-4b69-a907-ddd2f0fd1310.png",
+    "model": "soul_cinematic",
+    "jobId": "0f155efd-69ca-4b69-a907-ddd2f0fd1310",
+    "bytes": 2744406,
+    "format": "png",
+    "prompt": "Warm golden-hour documentary photograph overlooking evergreen ponderosa pine foothills in Spokane Valley Washington, low valley mist catching late afternoon amber sunlight over a timber-and-glass Pacific Northwest botanical cultivation greenhouse, timeless 35mm Kodak Portra film aesthetic, rich natural color, editorial magazine cover photography, no text"
+  },
+  "almanac.growerHands": {
+    "localPath": "/assets/img/higgsfield/almanac/grower-craft-hands.png",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064335_9cdb7f5e-cc66-4175-983d-00d915c47d06.png",
+    "model": "soul_cinematic",
+    "jobId": "9cdb7f5e-cc66-4175-983d-00d915c47d06",
+    "bytes": 3626566,
+    "format": "png",
+    "prompt": "Authentic editorial documentary close-up photograph of an artisan horticulturist's hands gently cradling a vibrant frosted green botanical bloom inside a warm sunlit greenhouse, soft natural window side-light, rich 35mm film grain texture, shallow depth of field, honest Pacific Northwest craft journalism photography, no text"
+  },
+  "almanac.fieldWorkbench": {
+    "localPath": "/assets/img/higgsfield/almanac/field-workbench.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064344_d9cbe452-3929-4c8b-9aff-bd0c4c2c19e1.webp",
+    "model": "gpt_image_2_6",
+    "jobId": "d9cbe452-3929-4c8b-9aff-bd0c4c2c19e1",
+    "bytes": 5233022,
+    "format": "webp",
+    "prompt": "Editorial overhead photograph of a weathered Pacific Northwest cedar grower workbench illuminated by warm afternoon window light: clear glass apothecary jars with green botanical harvests, small amber glass vials, open linen field ledger with blank pages, brass botanical hand lens, ceramic mug, calm Kinfolk-meets-almanac craft photography, no readable text"
+  }
+}
