@@ -1,0 +1,125 @@
+{
+  "conservatory.hero": {
+    "localPath": "/assets/img/higgsfield/conservatory/hero-conservatory.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064334_317f207c-1695-4312-90d1-df9e8d4f8a1f.webp",
+    "model": "gpt_image_2_6",
+    "jobId": "317f207c-1695-4312-90d1-df9e8d4f8a1f",
+    "bytes": 700662,
+    "format": "webp"
+  },
+  "conservatory.botanicalMacro": {
+    "localPath": "/assets/img/higgsfield/conservatory/botanical-macro.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_071048_0877a6c4-c159-47fc-8657-119ae6043b82.webp",
+    "model": "gpt_image_2_6",
+    "jobId": "0877a6c4-c159-47fc-8657-119ae6043b82",
+    "bytes": 564714,
+    "format": "webp"
+  },
+  "conservatory.extractionGlass": {
+    "localPath": "/assets/img/higgsfield/conservatory/extraction-glass.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064354_f016244b-24f2-4ffe-a2b8-2b3f906352b9.png",
+    "model": "soul_cinematic",
+    "jobId": "f016244b-24f2-4ffe-a2b8-2b3f906352b9",
+    "bytes": 131258,
+    "format": "webp"
+  },
+  "conservatory.atelierCuring": {
+    "localPath": "/assets/img/higgsfield/conservatory/atelier-curing.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064404_e6326434-38d6-48cd-b241-099af4f3adeb.webp",
+    "model": "gpt_image_2_6",
+    "jobId": "e6326434-38d6-48cd-b241-099af4f3adeb",
+    "bytes": 681228,
+    "format": "webp"
+  },
+  "monolith.heroPoster": {
+    "localPath": "/assets/img/higgsfield/monolith/hero-poster.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064326_4ed383bd-b602-4ac8-8fce-454b690bc83a.png",
+    "model": "soul_cinematic",
+    "jobId": "4ed383bd-b602-4ac8-8fce-454b690bc83a",
+    "bytes": 58738,
+    "format": "webp"
+  },
+  "monolith.heroVideo": {
+    "localPath": "/assets/img/higgsfield/monolith/hero-loop.mp4",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_065133_aa670e99-7aff-4a57-ac44-70e6c0f52027.mp4",
+    "model": "seedance_2_5",
+    "jobId": "aa670e99-7aff-4a57-ac44-70e6c0f52027",
+    "bytes": 933389,
+    "format": "mp4"
+  },
+  "monolith.resinMonolith": {
+    "localPath": "/assets/img/higgsfield/monolith/resin-monolith.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064333_d952e941-6734-4489-9995-1e9833d94bd8.png",
+    "model": "soul_cinematic",
+    "jobId": "d952e941-6734-4489-9995-1e9833d94bd8",
+    "bytes": 95938,
+    "format": "webp"
+  },
+  "monolith.campusDusk": {
+    "localPath": "/assets/img/higgsfield/monolith/campus-dusk.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064343_1b90ce4b-3a1b-43af-b931-e9e104b77291.png",
+    "model": "soul_location",
+    "jobId": "1b90ce4b-3a1b-43af-b931-e9e104b77291",
+    "bytes": 81026,
+    "format": "webp"
+  },
+  "terpenePop.heroCampaign": {
+    "localPath": "/assets/img/higgsfield/terpene-pop/hero-pop-campaign.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064332_db4c8c05-e14d-4244-b946-1db02e27b782.webp",
+    "model": "gpt_image_2_6",
+    "jobId": "db4c8c05-e14d-4244-b946-1db02e27b782",
+    "bytes": 534256,
+    "format": "webp"
+  },
+  "terpenePop.pandaGif": {
+    "localPath": "/assets/img/higgsfield/terpene-pop/panda-stamp.gif",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064333_6915e2ab-f204-484b-8ecb-d3c499492ba2.gif",
+    "model": "gpt_image_2_6",
+    "jobId": "6915e2ab-f204-484b-8ecb-d3c499492ba2",
+    "bytes": 331224,
+    "format": "gif"
+  },
+  "terpenePop.flowerSpread": {
+    "localPath": "/assets/img/higgsfield/terpene-pop/pop-flower-spread.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064334_c1e170fa-6a2d-4313-a7eb-a9119f93b894.webp",
+    "model": "gpt_image_2_6",
+    "jobId": "c1e170fa-6a2d-4313-a7eb-a9119f93b894",
+    "bytes": 688002,
+    "format": "webp"
+  },
+  "terpenePop.resinSpread": {
+    "localPath": "/assets/img/higgsfield/terpene-pop/pop-resin-spread.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064334_fa2d5ecc-8b44-4cd5-8556-2940ec1fa023.webp",
+    "model": "gpt_image_2_6",
+    "jobId": "fa2d5ecc-8b44-4cd5-8556-2940ec1fa023",
+    "bytes": 755354,
+    "format": "webp"
+  },
+  "almanac.heroSpokaneValley": {
+    "localPath": "/assets/img/higgsfield/almanac/hero-spokane-valley.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064325_0f155efd-69ca-4b69-a907-ddd2f0fd1310.png",
+    "model": "soul_cinematic",
+    "jobId": "0f155efd-69ca-4b69-a907-ddd2f0fd1310",
+    "bytes": 137934,
+    "format": "webp",
+    "prompt": "Warm golden-hour documentary photograph overlooking evergreen ponderosa pine foothills in Spokane Valley Washington, low valley mist catching late afternoon amber sunlight over a timber-and-glass Pacific Northwest botanical cultivation greenhouse, timeless 35mm Kodak Portra film aesthetic, rich natural color, editorial magazine cover photography, no text"
+  },
+  "almanac.growerHands": {
+    "localPath": "/assets/img/higgsfield/almanac/grower-craft-hands.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064335_9cdb7f5e-cc66-4175-983d-00d915c47d06.png",
+    "model": "soul_cinematic",
+    "jobId": "9cdb7f5e-cc66-4175-983d-00d915c47d06",
+    "bytes": 159660,
+    "format": "webp",
+    "prompt": "Authentic editorial documentary close-up photograph of an artisan horticulturist's hands gently cradling a vibrant frosted green botanical bloom inside a warm sunlit greenhouse, soft natural window side-light, rich 35mm film grain texture, shallow depth of field, honest Pacific Northwest craft journalism photography, no text"
+  },
+  "almanac.fieldWorkbench": {
+    "localPath": "/assets/img/higgsfield/almanac/field-workbench.webp",
+    "remoteUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3EYPmwtztSzZFM0MKDfVfBshbpu/hf_20261219_064344_d9cbe452-3929-4c8b-9aff-bd0c4c2c19e1.webp",
+    "model": "gpt_image_2_6",
+    "jobId": "d9cbe452-3929-4c8b-9aff-bd0c4c2c19e1",
+    "bytes": 517252,
+    "format": "webp",
+    "prompt": "Editorial overhead photograph of a weathered Pacific Northwest cedar grower workbench illuminated by warm afternoon window light: clear glass apothecary jars with green botanical harvests, small amber glass vials, open linen field ledger with blank pages, brass botanical hand lens, ceramic mug, calm Kinfolk-meets-almanac craft photography, no readable text"
+  }
+}
