@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phat Panda — House of Twelve Brands | Spokane Valley, WA</title>
+  <meta name="description" content="Phat Panda (Grow Op Farms) — Washington's #1 Tier-3 cannabis producer seven years running (2019–2025). Twelve flagship brands grown in Spokane Valley and stocked at 388+ WA retailers.">
+  <meta name="theme-color" content="#0B0B0C">
+  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://tile.openstreetmap.org">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="/assets/css/concept-11.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#top" aria-label="Phat Panda Home">
+        <img src="/assets/img/logos/PP-WhiteGreen-Wide.svg" alt="Phat Panda" width="70" height="46">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#story">About</a>
+        <a href="#brands">12 Brands</a>
+        <a href="#find-us">Find Us</a>
+        <a href="#awards">Awards</a>
+        <a href="#press">Press</a>
+        <a href="#tech">Bamboo</a>
+        <a href="/careers.html">Careers</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-ghost btn-sm header-direct" href="https://phatpandadirect.com/" target="_blank" rel="noopener">
+          <span>Shop Direct</span>
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/>
+          </svg>
+        </a>
+        <a class="btn btn-green btn-sm header-find" href="#find-us">
+          <span>Find Near You</span>
+        </a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3 6.5H21M3 12H21M3 17.5H21" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav container" aria-label="Mobile navigation">
+        <a href="#story">About</a>
+        <a href="#brands">12 Brands</a>
+        <a href="#find-us">Find Us</a>
+        <a href="#awards">Awards</a>
+        <a href="#press">Press</a>
+        <a href="#tech">Bamboo</a>
+        <a href="/careers.html">Careers</a>
+        <div class="mobile-drawer-actions">
+          <a class="btn btn-green" href="#find-us">Find Near You</a>
+          <a class="btn btn-outline" href="https://phatpandadirect.com/" target="_blank" rel="noopener">Shop Direct</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- SECTION 1: OBSIDIAN FLAGSHIP HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <img
+          src="/assets/img/higgsfield/r3-brandhouse/hero-dark-brandhouse.webp"
+          alt="Phat Panda dark-studio flagship visual featuring frosted indoor flower jars and golden live resin under emerald lighting"
+          fetchpriority="high"
+        >
+        <div class="hero-vignette" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <h1 id="hero-title" class="hero-title">WASHINGTON'S HOUSE OF TWELVE BRANDS.</h1>
+          <p class="hero-lead">Cultivated in Spokane Valley since 2014. Washington's #1 Tier-3 producer seven consecutive years (2019–2025), uniting an 850+ team across our 60,000+ sq ft indoor facility.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-green" href="#brands">
+              <span>Meet the 12 Brands</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/>
+              </svg>
+            </a>
+            <a class="btn btn-outline" href="#find-us">
+              <span>Find Products Near You</span>
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M8 1.5C5.2 1.5 3 3.7 3 6.5C3 10.2 8 14.5 8 14.5C8 14.5 13 10.2 13 6.5C13 3.7 10.8 1.5 8 1.5Z" stroke="currentColor" stroke-width="1.5"/>
+                <circle cx="8" cy="6.5" r="1.8" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <dl class="hero-stats tabular" aria-label="Phat Panda corporate scale">
+          <div class="hero-stat">
+            <dt>Established</dt>
+            <dd>Est. 2014</dd>
+          </div>
+          <div class="hero-stat">
+            <dt>Market Rank</dt>
+            <dd>#1 WA Producer 7 Years</dd>
+          </div>
+          <div class="hero-stat">
+            <dt>Spokane Valley</dt>
+            <dd>850+ Team</dd>
+          </div>
+          <div class="hero-stat">
+            <dt>Retail Network</dt>
+            <dd>388+ WA Retailers</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- SECTION 2: WHO WE ARE / STORY & CAMPUS -->
+    <section class="section-story" id="story" aria-labelledby="story-title">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-copy-col">
+            <h2 id="story-title" class="section-title">TWELVE YEARS IN SPOKANE VALLEY.</h2>
+            <p class="story-body">Founded in 2014 by Robert and Katrina McKinley at 2611 N Woodruff Rd in Spokane Valley, Grow Op Farms grew from an original 30-Panda crew into Washington's #1 Tier-3 cannabis house. Across twelve years of disciplined indoor cultivation, extraction, and manufacturing, our 850+ team now spans 3 states &amp; growing — Washington, California, and Massachusetts, plus Dabstract partnerships in Maryland and Missouri.</p>
+            <p class="story-body">Under one 60,000+ sq ft indoor roof, our cultivators steward 80+ strains and 800 mother plants — supplying twelve distinct consumer brands with consistent, lab-verified quality across 388+ licensed Washington retailers.</p>
+
+            <dl class="story-metrics tabular">
+              <div class="story-metric">
+                <dt>Cultivation Campus</dt>
+                <dd>60,000+ sq ft</dd>
+              </div>
+              <div class="story-metric">
+                <dt>Active Genetics</dt>
+                <dd>80+ Strains</dd>
+              </div>
+              <div class="story-metric">
+                <dt>Living Library</dt>
+                <dd>800 Mother Plants</dd>
+              </div>
+              <div class="story-metric">
+                <dt>Multi-State Footprint</dt>
+                <dd>3 States &amp; Growing</dd>
+              </div>
+            </dl>
+
+            <div class="founders-row">
+              <figure class="founder-card">
+                <div class="founder-frame">
+                  <img src="/assets/img/founders/rob.jpg" alt="Robert and Katrina McKinley, Co-Founders of Phat Panda" loading="lazy">
+                </div>
+                <figcaption class="founder-caption">
+                  <strong>Robert &amp; Katrina McKinley</strong>
+                  <span>Co-Founders</span>
+                </figcaption>
+              </figure>
+              <figure class="founder-card">
+                <div class="founder-frame">
+                  <img src="/assets/img/founders/katrina.jpg" alt="Katrina McKinley, Co-Founder and COO of Grow Op Farms" loading="lazy">
+                </div>
+                <figcaption class="founder-caption">
+                  <strong>Katrina McKinley</strong>
+                  <span>Co-Founder &amp; COO</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <div class="story-visual-col">
+            <figure class="campus-feature">
+              <img src="/assets/img/higgsfield/monolith/campus-dusk.webp" alt="Grow Op Farms Spokane Valley campus exterior at dusk" loading="lazy">
+              <figcaption class="campus-caption tabular">ARCHITECTURAL CONCEPT · SPOKANE VALLEY, WA</figcaption>
+            </figure>
+
+            <div class="rooms-panel" aria-label="Spokane Valley indoor cultivation rooms">
+              <div class="rooms-head">
+                <h3 class="rooms-heading">INSIDE THE SPOKANE VALLEY CANOPIES</h3>
+                <div class="room-switcher" role="tablist" aria-label="Select cultivation room">
+                  <button class="room-btn is-active" type="button" role="tab" aria-selected="true" data-room="0">Room 01</button>
+                  <button class="room-btn" type="button" role="tab" aria-selected="false" data-room="1">Room 02</button>
+                  <button class="room-btn" type="button" role="tab" aria-selected="false" data-room="2">Room 03</button>
+                  <button class="room-btn" type="button" role="tab" aria-selected="false" data-room="3">Room 04</button>
+                </div>
+              </div>
+              <div class="room-stage">
+                <img id="room-image" src="/assets/img/hero/room-1-white-runtz.jpg" alt="White Runtz flowering canopy inside Spokane Valley Room 1" loading="lazy">
+              </div>
+              <div class="room-meta" aria-live="polite">
+                <strong id="room-title">Room 01 · White Runtz</strong>
+                <span id="room-note">High-density LED flowering bay producing resin-heavy colas for Phat Panda flower and fresh-frozen extraction.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: CENTERPIECE — HOUSE OF 12 BRANDS -->
+    <section class="section-brands" id="brands" aria-labelledby="brands-title">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <h2 id="brands-title" class="section-title">THE HOUSE OF TWELVE BRANDS.</h2>
+            <p class="section-lead">Twelve distinct cannabis houses engineered under one Spokane Valley roof — spanning indoor flower, live resin concentrates, all-in-one vapes, edibles, infused pre-rolls, and beverages.</p>
+          </div>
+
+          <div class="brands-toolbar">
+            <div class="filter-bar" role="group" aria-label="Filter brands by category">
+              <button class="filter-pill is-active" type="button" data-brand-filter="all" aria-pressed="true">All 12</button>
+              <button class="filter-pill" type="button" data-brand-filter="flower" aria-pressed="false">Flower</button>
+              <button class="filter-pill" type="button" data-brand-filter="concentrate" aria-pressed="false">Concentrates</button>
+              <button class="filter-pill" type="button" data-brand-filter="vape" aria-pressed="false">Vapes</button>
+              <button class="filter-pill" type="button" data-brand-filter="edible" aria-pressed="false">Edibles</button>
+              <button class="filter-pill" type="button" data-brand-filter="preroll" aria-pressed="false">Pre-Rolls</button>
+              <button class="filter-pill" type="button" data-brand-filter="beverage" aria-pressed="false">Beverages</button>
+            </div>
+            <p class="brand-count tabular" id="brand-count" aria-live="polite">12 brands shown</p>
+          </div>
+        </div>
+
+        <!-- Selected Brand Profile Panel -->
+        <article class="brand-spotlight" id="brand-spotlight" aria-live="polite">
+          <div class="spotlight-plaque">
+            <img id="spotlight-logo" src="/assets/img/logos/PP-BlackGreen-Square.svg" alt="Phat Panda mark">
+          </div>
+          <div class="spotlight-body">
+            <div class="spotlight-top">
+              <h3 class="spotlight-name" id="spotlight-name">PHAT PANDA</h3>
+              <span class="spotlight-cat" id="spotlight-cat">Flower · Pre-Rolls · Vapes</span>
+            </div>
+            <p class="spotlight-desc" id="spotlight-desc">Flagship indoor Washington flower, pre-rolls, and vapes; Washington's #1 Tier-3 cannabis producer seven consecutive years (2019–2025).</p>
+            <p class="spotlight-accolade" id="spotlight-accolade">Stewarding 80+ cultivars and 800 mother plants in Spokane Valley — led by signature genetics including Golden Pineapple, White Runtz, Wedding Cake, and GMO.</p>
+          </div>
+          <div class="spotlight-action">
+            <a class="btn btn-green btn-sm" href="#find-us">
+              <span>Find in WA Stores</span>
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- 12 Brand Architectural Grid -->
+        <div class="brand-grid" id="brand-grid">
+          <button class="brand-card is-selected" type="button" data-brand="phat-panda" data-categories="flower preroll vape" aria-pressed="true">
+            <div class="brand-plaque">
+              <img src="/assets/img/logos/PP-BlackGreen-Square.svg" alt="Phat Panda logo" loading="lazy">
+            </div>
+            <div class="brand-meta">
+              <span class="brand-cat">Flower · Pre-Rolls · Vapes</span>
+              <h3 class="brand-name">PHAT PANDA</h3>
+              <p class="brand-desc">Flagship indoor Washington flower, pre-rolls, and vapes; #1 WA producer 2019–2025.</p>
+            </div>
+          </button>
+
+          <button class="brand-card" type="button" data-brand="dabstract" data-categories="concentrate vape" aria-pressed="false">
+            <div class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/Dabstract%20Black.svg" alt="Dabstract logo" loading="lazy">
+            </div>
+            <div class="brand-meta">
+              <span class="brand-cat">Concentrates · Vapes</span>
+              <h3 class="brand-name">DABSTRACT</h3>
+              <p class="brand-desc">Fresh-frozen live resin &amp; distillate extraction house; 6 DOPE Cup placements &amp; 2019 High Times Cup 1st Place Vape.</p>
+            </div>
+          </button>
+
+          <button class="brand-card" type="button" data-brand="hot-sugar" data-categories="edible" aria-pressed="false">
+            <div class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/Hot%20Sugar%20Black.svg" alt="Hot Sugar logo" loading="lazy">
+            </div>
+            <div class="brand-meta">
+              <span class="brand-cat">Edibles</span>
+              <h3 class="brand-name">HOT SUGAR</h3>
+              <p class="brand-desc">Infused artisan confections crafted in Spokane Valley for bold flavor and consistency.</p>
+            </div>
+          </button>
+
+          <button class="brand-card" type="button" data-brand="panda-pen" data-categories="vape" aria-pressed="false">
+            <div class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/Panda%20Pen%20Black.svg" alt="Panda Pen logo" loading="lazy">
+            </div>
+            <div class="brand-meta">
+              <span class="brand-cat">Vapes</span>
+              <h3 class="brand-name">PANDA PEN</h3>
+              <p class="brand-desc">1g all-in-one disposable vape built for smooth draw and strain-forward flavor.</p>
+            </div>
+          </button>
+
+          <button class="brand-card" type="button" data-brand="bangers" data-categories="preroll" aria-pressed="false">
+            <div class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/Bangers%20Black.svg" alt="Bangers logo" loading="lazy">
+            </div>
+            <div class="brand-meta">
+              <span class="brand-cat">Pre-Rolls</span>
+              <h3 class="brand-name">BANGERS</h3>
+              <p class="brand-desc">Potent infused pre-rolls combining indoor flower with high-terpene extracts.</p>
+            </div>
+          </button>
+
+          <button class="brand-card" type="button" data-brand="juice-box" data-categories="vape" aria-pressed="false">
+            <div class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/Juice%20Box%20Full%20Color.svg" alt="Juice Box logo" loading="lazy">
+            </div>
+            <div class="brand-meta">
+              <span class="brand-cat">Vapes</span>
+              <h3 class="brand-name">JUICE BOX</h3>
+              <p class="brand-desc">Bright, fruit-forward vaporizers formulated for bold everyday flavor.</p>
+            </div>
+          </button>
+
+          <button class="brand-card" type="button" data-brand="cake-house" data-categories="flower" aria-pressed="false">
+            <div class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/cakehouse-stacked-004.svg" alt="Cake House logo" loading="lazy">
+            </div>
+            <div class="brand-meta">
+              <span class="brand-cat">Flower</span>
+              <h3 class="brand-name">CAKE HOUSE</h3>
+              <p class="brand-desc">Dessert-profile indoor genetics grown for dense frost and sweet aroma.</p>
+            </div>
+          </button>
+
+          <button class="brand-card" type="button" data-brand="kandy-shoppe" data-categories="edible" aria-pressed="false">
+            <div class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/Kandy%20Shoppe%20Logo.svg" alt="Kandy Shoppe logo" loading="lazy">
+            </div>
+            <div class="brand-meta">
+              <span class="brand-cat">Edibles</span>
+              <h3 class="brand-name">KANDY SHOPPE</h3>
+              <p class="brand-desc">Nostalgic fruit-forward infused candies made in-house.</p>
+            </div>
+          </button>
+
+          <button class="brand-card" type="button" data-brand="snickle-fritz" data-categories="flower preroll" aria-pressed="false">
+            <div class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/SnickleFritz%20-%20Black.svg" alt="Snickle Fritz logo" loading="lazy">
+            </div>
+            <div class="brand-meta">
+              <span class="brand-cat">Flower · Pre-Rolls</span>
+              <h3 class="brand-name">SNICKLE FRITZ</h3>
+              <p class="brand-desc">Dependable everyday Washington flower and pre-rolls built for approachable value.</p>
+            </div>
+          </button>
+
+          <button class="brand-card" type="button" data-brand="hot-shotz" data-categories="beverage" aria-pressed="false">
+            <div class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/Hotshotz%20Black.svg" alt="Hot Shotz logo" loading="lazy">
+            </div>
+            <div class="brand-meta">
+              <span class="brand-cat">Beverages</span>
+              <h3 class="brand-name">HOT SHOTZ</h3>
+              <p class="brand-desc">Crisp, fast-acting infused beverages built for effortless sessions.</p>
+            </div>
+          </button>
+
+          <button class="brand-card" type="button" data-brand="eluzion" data-categories="flower" aria-pressed="false">
+            <div class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/28Eluzion%20Blue.png" alt="Eluzion logo" loading="lazy">
+            </div>
+            <div class="brand-meta">
+              <span class="brand-cat">Flower</span>
+              <h3 class="brand-name">ELUZION</h3>
+              <p class="brand-desc">Curated indoor exotic cultivars selected for standout bag appeal and nose.</p>
+            </div>
+          </button>
+
+          <button class="brand-card" type="button" data-brand="firecracker" data-categories="preroll" aria-pressed="false">
+            <div class="brand-plaque">
+              <img src="/assets/img/logos/sub-brands/Firecracker%20Full%20Color.svg" alt="Firecracker logo" loading="lazy">
+            </div>
+            <div class="brand-meta">
+              <span class="brand-cat">Pre-Rolls</span>
+              <h3 class="brand-name">FIRECRACKER</h3>
+              <p class="brand-desc">High-impact infused pre-rolls engineered for slow, potent burn.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: FIND OUR PRODUCTS NEAR YOU — EMBEDDED DARK INTERACTIVE WA MAP -->
+    <section class="section-locator" id="find-us" aria-labelledby="locator-title">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <h2 id="locator-title" class="section-title">FIND OUR PRODUCTS NEAR YOU</h2>
+            <p class="section-lead">388+ licensed Washington retailers carrying Phat Panda, Dabstract, Hot Sugar, and the full family of brands.</p>
+          </div>
+          <a class="btn btn-outline btn-sm" href="/retailers.html">
+            <span>Open full-screen map</span>
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="locator-shell">
+          <aside class="locator-sidebar" aria-label="Filter Washington retailers">
+            <div class="locator-controls">
+              <label class="sr-only" for="search">Search retailers by city, ZIP, or dispensary name</label>
+              <div class="locator-search">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <circle cx="7" cy="7" r="4.8" stroke="currentColor" stroke-width="1.6"/>
+                  <path d="M10.7 10.7L14 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/>
+                </svg>
+                <input id="search" type="search" placeholder="Search by city, ZIP, or dispensary" autocomplete="off">
+              </div>
+
+              <div class="region-filters" id="region-filters" role="group" aria-label="Filter by Washington region">
+                <button class="region-btn is-active" type="button" data-region="all" aria-pressed="true">All regions</button>
+                <button class="region-btn" type="button" data-region="Seattle" aria-pressed="false">Seattle metro</button>
+                <button class="region-btn" type="button" data-region="Vancouver" aria-pressed="false">SW Washington</button>
+                <button class="region-btn" type="button" data-region="Tri" aria-pressed="false">Tri-Cities</button>
+                <button class="region-btn" type="button" data-region="Spokane" aria-pressed="false">Spokane / East</button>
+                <button class="region-btn" type="button" data-region="Tacoma" aria-pressed="false">Tacoma / Olympia</button>
+              </div>
+
+              <p class="locator-count tabular" aria-live="polite">
+                Showing <strong id="count">388</strong> licensed WA retailers
+              </p>
+            </div>
+
+            <div class="locator-results" id="results" tabindex="0" aria-label="Matching Washington retailers">
+              <div class="locator-empty">Loading Washington retailers...</div>
+            </div>
+          </aside>
+
+          <div class="locator-map-wrap">
+            <div id="map" role="region" aria-label="Interactive Washington State dispensary map"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: AWARDS LEDGER (ALABASTER CONTRAST BAND) -->
+    <section class="section-awards" id="awards" aria-labelledby="awards-title">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <h2 id="awards-title" class="section-title section-title--dark">VERIFIED HONORS &amp; MILESTONES.</h2>
+            <p class="section-lead section-lead--dark">Nine verified industry honors spanning BDS / Headset market leadership, Cannabis Cup &amp; DOPE Cup podiums, and our latest Spring 2026 extraction drop.</p>
+          </div>
+          <span class="awards-total tabular">9 Verified Milestones</span>
+        </div>
+
+        <ol class="awards-ledger">
+          <li class="award-row is-milestone">
+            <span class="award-year tabular">APR 2026</span>
+            <h3 class="award-name">Dabstract Live Resin · Spring Drop</h3>
+            <p class="award-detail">Pineapple Mintz, Tropical Trifle, Blueberry Pancakes, and Apple Tartz — fresh-frozen single-source extraction.</p>
+          </li>
+          <li class="award-row is-milestone">
+            <span class="award-year tabular">2019–2025</span>
+            <h3 class="award-name">#1 WA Producer</h3>
+            <p class="award-detail">Top-selling Tier 3 cannabis producer in Washington State seven consecutive years · BDS / Headset rankings.</p>
+          </li>
+          <li class="award-row">
+            <span class="award-year tabular">2020</span>
+            <h3 class="award-name">Inlander Best of NW</h3>
+            <p class="award-detail">Best Cannabis Brand · Reader-voted across the Inland Northwest &amp; Spokane region.</p>
+          </li>
+          <li class="award-row">
+            <span class="award-year tabular">2019</span>
+            <h3 class="award-name">High Times Cannabis Cup</h3>
+            <p class="award-detail">1st Place Vape Pens · Dabstract Orange Zkittlez (Seattle).</p>
+          </li>
+          <li class="award-row">
+            <span class="award-year tabular">2019</span>
+            <h3 class="award-name">Seattle Cannabis Cup</h3>
+            <p class="award-detail">3rd Place Non-Solvent Hash · Point Break Live Rosin.</p>
+          </li>
+          <li class="award-row">
+            <span class="award-year tabular">2018</span>
+            <h3 class="award-name">DOPE Cup Washington</h3>
+            <p class="award-detail">Best Infused Pre-Roll &amp; Most Potent Flower (GMO).</p>
+          </li>
+          <li class="award-row">
+            <span class="award-year tabular">2018</span>
+            <h3 class="award-name">DOPE Cup — Dabstract</h3>
+            <p class="award-detail">6 DOPE Cup placements (incl. 1st Live Resin &amp; 1st Distillate).</p>
+          </li>
+          <li class="award-row">
+            <span class="award-year tabular">2018</span>
+            <h3 class="award-name">Green Entrepreneur 100</h3>
+            <p class="award-detail">Cannabis Leaders list · Rob McKinley named to inaugural class.</p>
+          </li>
+          <li class="award-row">
+            <span class="award-year tabular">2018</span>
+            <h3 class="award-name">High Times 100</h3>
+            <p class="award-detail">Most Influential People in Cannabis.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SECTION 6: IN THE PRESS -->
+    <section class="section-press" id="press" aria-labelledby="press-title">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <h2 id="press-title" class="section-title">IN THE PRESS.</h2>
+            <p class="section-lead">Independent trade profiles, facility tours, leadership interviews, and our Sweetleaf Collective 501(c)(3) medical access partnership.</p>
+          </div>
+          <div class="press-links-top">
+            <a class="btn btn-outline btn-sm" href="/press.html">Press Kit</a>
+            <a class="btn btn-outline btn-sm" href="/news/">Newsroom</a>
+          </div>
+        </div>
+
+        <ul class="press-grid">
+          <li class="press-item">
+            <a href="https://mgmagazine.com/press-releases/phat-panda-partners-with-sweetleaf-collective-501-3c-to-help-low-income-terminally-ill-patients-get-access-to-medical-cannabis/" target="_blank" rel="noopener">
+              <span class="press-pub">mg Magazine · 2023</span>
+              <span class="press-headline">Phat Panda x Sweetleaf Collective 501(c)(3) — Free Medical Cannabis for Veterans &amp; Patients</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-item">
+            <a href="https://www.marijuanaventure.com/women-to-watch-katrina-mckinley/" target="_blank" rel="noopener">
+              <span class="press-pub">Marijuana Venture · 2024</span>
+              <span class="press-headline">Women to Watch: Katrina McKinley</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-item">
+            <a href="https://www.youtube.com/watch?v=rajSGqSUxFk" target="_blank" rel="noopener">
+              <span class="press-pub">Lowtemp Industries · 2025</span>
+              <span class="press-headline">Facility Tour — Washington's Largest Tier 3 Producer</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-item">
+            <a href="https://www.cannabisbusinesstimes.com/packaging-branding/marketing-your-cannabis-business/news/15703496/phat-pandas-co-founders-share-how-they-got-to-no-1-in-washingtons-marijuana-marketplace" target="_blank" rel="noopener">
+              <span class="press-pub">Cannabis Business Times</span>
+              <span class="press-headline">Phat Panda's Co-Founders Share How They Got to No. 1 in Washington's Marketplace</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-item">
+            <a href="https://hightimes.com/culture/the-winners-of-the-high-times-100/" target="_blank" rel="noopener">
+              <span class="press-pub">High Times</span>
+              <span class="press-headline">The Winners of the High Times 100 Most Influential People in Cannabis</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-item">
+            <a href="https://mgretailer.com/business/growing-horticulture/phat-panda-has-created-the-perfect-marijuana-strain-factory/" target="_blank" rel="noopener">
+              <span class="press-pub">MG Retailer</span>
+              <span class="press-headline">Phat Panda Has Created the Perfect Marijuana Strain Factory</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-item">
+            <a href="https://www.spokesman.com/stories/2021/mar/15/qa-katrina-mckinley-coo-of-grow-op-farms-in-spokan/" target="_blank" rel="noopener">
+              <span class="press-pub">The Spokesman-Review</span>
+              <span class="press-headline">Q&amp;A with Katrina McKinley, COO of Grow Op Farms in Spokane Valley</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-item">
+            <a href="https://www.marijuanaventure.com/panda-monium/" target="_blank" rel="noopener">
+              <span class="press-pub">Marijuana Venture</span>
+              <span class="press-headline">Panda-Monium: Inside Washington's First Million-Dollar Cannabis Month</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-item">
+            <a href="https://www.youtube.com/watch?v=vWxKpn-pNRo" target="_blank" rel="noopener">
+              <span class="press-pub">Canna Cribs</span>
+              <span class="press-headline">Inside a 60,000 Sq Ft Grow Op Farms Cultivation &amp; Extraction Tour</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="press-item">
+            <a href="https://www.newcannabisventures.com/washingtons-top-selling-producer-grow-op-farms-has-been-selling-phat-panda-products-like-crazy-and-could-have-the-states-first-1-million-month/" target="_blank" rel="noopener">
+              <span class="press-pub">New Cannabis Ventures</span>
+              <span class="press-headline">Washington's Top-Selling Producer: Grow Op Farms &amp; Phat Panda</span>
+              <span class="press-arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SECTION 7: POWERED BY BAMBOO -->
+    <section class="section-bamboo" id="tech" aria-labelledby="bamboo-title">
+      <div class="container">
+        <div class="section-head section-head-split">
+          <div>
+            <h2 id="bamboo-title" class="section-title">POWERED BY BAMBOO.</h2>
+            <p class="section-lead">Enterprise seed-to-sale traceability, B2B wholesale menus, and AI-assisted replenishment software uniting Grow Op Farms and 388+ retail doors.</p>
+          </div>
+          <a class="btn btn-outline btn-sm" href="https://getbamboo.com" target="_blank" rel="noopener">
+            <span>Visit getbamboo.com</span>
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="bamboo-shell">
+          <div class="bamboo-tabs" role="tablist" aria-label="Bamboo platform modules">
+            <button class="bamboo-tab is-active" type="button" role="tab" id="tab-trace" aria-selected="true" aria-controls="panel-trace" tabindex="0">Bamboo Trace</button>
+            <button class="bamboo-tab" type="button" role="tab" id="tab-sales" aria-selected="false" aria-controls="panel-sales" tabindex="-1">Bamboo Sales</button>
+            <button class="bamboo-tab" type="button" role="tab" id="tab-smartcart" aria-selected="false" aria-controls="panel-smartcart" tabindex="-1">Smart Cart AI</button>
+            <button class="bamboo-tab" type="button" role="tab" id="tab-portal" aria-selected="false" aria-controls="panel-portal" tabindex="-1">Bamboo Portal</button>
+          </div>
+
+          <div class="bamboo-panels">
+            <div class="bamboo-panel" role="tabpanel" id="panel-trace" aria-labelledby="tab-trace">
+              <h3>BAMBOO TRACE</h3>
+              <p>Unified BioTrack, Metrc, and CCRS compliance infrastructure tracking every harvest lot, extraction batch, and lab manifest across state boundaries in real time.</p>
+              <ul class="bamboo-specs">
+                <li>BioTrack · Metrc · CCRS</li>
+                <li>Batch Lot Genealogy</li>
+                <li>Multi-State Sync</li>
+              </ul>
+            </div>
+
+            <div class="bamboo-panel" role="tabpanel" id="panel-sales" aria-labelledby="tab-sales" hidden>
+              <h3>BAMBOO SALES</h3>
+              <p>Live B2B wholesale CRM powering territory routing, real-time vault availability, and direct order fulfillment across 388+ licensed Washington dispensaries.</p>
+              <ul class="bamboo-specs">
+                <li>B2B Retailer CRM</li>
+                <li>Live Wholesale Menus</li>
+                <li>Territory Routing</li>
+              </ul>
+            </div>
+
+            <div class="bamboo-panel" role="tabpanel" id="panel-smartcart" aria-labelledby="tab-smartcart" hidden>
+              <h3>SMART CART AI</h3>
+              <p>Intelligent wholesale replenishment drafting recommended buyer carts from verified dispensary sell-through velocity and historical order patterns.</p>
+              <ul class="bamboo-specs">
+                <li>AI Order Drafting</li>
+                <li>Velocity Forecasting</li>
+                <li>Rapid Buyer Checkout</li>
+              </ul>
+            </div>
+
+            <div class="bamboo-panel" role="tabpanel" id="panel-portal" aria-labelledby="tab-portal" hidden>
+              <h3>BAMBOO PORTAL</h3>
+              <p>Single sign-on command center unifying multi-state cannabis licenses, wholesale invoicing, and account administration under one credential.</p>
+              <ul class="bamboo-specs">
+                <li>Single Sign-On (SSO)</li>
+                <li>Multi-State Licenses</li>
+                <li>Unified Billing</li>
+              </ul>
+            </div>
+          </div>
+
+          <blockquote class="rob-quote">
+            <p>“Bamboo has helped streamline the sales operation, allowing my team and I to focus more on the branding and cultivation side of the business.”</p>
+            <footer>— <cite>Rob McKinley, Co-Founder, Phat Panda</cite></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: JOIN THE PANDA FAMILY -->
+    <section class="section-closing" aria-labelledby="closing-title">
+      <div class="container">
+        <div class="closing-banner">
+          <div class="closing-copy">
+            <h2 id="closing-title" class="closing-title">JOIN THE PANDA FAMILY.</h2>
+            <p class="closing-lead">Build your career inside Spokane Valley's 60,000+ sq ft flagship campus alongside 850+ cultivators, extractors, chefs, and brand builders — or connect with our wholesale team.</p>
+            <div class="closing-actions">
+              <a class="btn btn-dark" href="/careers.html">Explore Careers</a>
+              <a class="btn btn-dark-outline" href="/contact.html">Wholesale &amp; Contact</a>
+              <a class="btn btn-dark-outline" href="/brand-guide.html">Brand Guide</a>
+            </div>
+          </div>
+
+          <dl class="closing-specs tabular">
+            <div>
+              <dt>Campus Headquarters</dt>
+              <dd>2611 N Woodruff Rd, Spokane Valley, WA 99206</dd>
+            </div>
+            <div>
+              <dt>Employee Verification</dt>
+              <dd><a href="tel:+15046122673">+1 (504) 612-2673</a></dd>
+            </div>
+            <div>
+              <dt>Active States</dt>
+              <dd>WA · CA · MA (+ MD &amp; MO via Dabstract)</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="/assets/img/logos/PP-WhiteGreen-Wide.svg" alt="Phat Panda" width="160" height="36">
+          <p class="footer-address">2611 N Woodruff Rd, Spokane Valley, WA 99206</p>
+          <p class="footer-phone">Employee Verification: <a href="tel:+15046122673">+1 (504) 612-2673</a></p>
+        </div>
+
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h3>Explore</h3>
+            <ul>
+              <li><a href="#story">About</a></li>
+              <li><a href="#brands">12 Brands</a></li>
+              <li><a href="/retailers.html">Find Us / Retailers</a></li>
+              <li><a href="/news/">Newsroom</a></li>
+              <li><a href="/press.html">Press Kit</a></li>
+              <li><a href="/careers.html">Careers</a></li>
+              <li><a href="/contact.html">Contact</a></li>
+              <li><a href="/brand-guide.html">Brand Guide</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Follow</h3>
+            <ul>
+              <li><a href="https://www.instagram.com/phatpanda/" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="https://www.facebook.com/phatpandastore/" target="_blank" rel="noopener">Facebook</a></li>
+              <li><a href="https://twitter.com/phatpanda" target="_blank" rel="noopener">X / Twitter</a></li>
+              <li><a href="https://www.youtube.com/channel/UCqo7FtH5laZXTYvu8_jVYcw" target="_blank" rel="noopener">YouTube</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Compliance</h3>
+            <p class="compliance-note">Adult-use cannabis products intended strictly for persons 21 years of age or older.</p>
+            <button id="preview-gate" class="btn btn-outline btn-sm" type="button">Preview 21+ Gate</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-wac">
+        <p class="wac-text">Warning: This product has intoxicating effects and may be habit forming. Marijuana can impair concentration, coordination, and judgment. Do not operate a vehicle or machinery under the influence of this drug. There may be health risks associated with consumption of this product. For use only by adults 21 and older. Keep out of the reach of children. Marijuana products may be purchased by persons 21 years of age or older. WAC 314-55-155(5)</p>
+      </div>
+
+      <div class="footer-bottom tabular">
+        <span>© 2026 Phat Panda LLC. All rights reserved.</span>
+        <span>Grow Op Farms · Spokane Valley, Washington</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 21+ AGE GATE MODAL (WAC 314-55-155(5)) -->
+  <div id="gate" class="age-gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" hidden>
+    <div class="gate-backdrop"></div>
+    <div class="gate-card">
+      <img class="gate-logo" src="/assets/img/logos/PP-WhiteGreen-Wide.svg" alt="Phat Panda" width="168" height="36">
+      <h2 id="gate-title" class="gate-title">ARE YOU 21 OR OLDER?</h2>
+      <p class="gate-copy">Access to Phat Panda digital properties requires confirmation that you are of legal cannabis purchasing age (21+) under Washington State law.</p>
+      <div class="gate-actions">
+        <button id="g-yes" class="btn btn-green" type="button">Yes, I am 21+</button>
+        <button id="g-no" class="btn btn-outline" type="button">No, Exit Site</button>
+      </div>
+      <p class="gate-wac">Warning: This product has intoxicating effects and may be habit forming. Marijuana can impair concentration, coordination, and judgment. Do not operate a vehicle or machinery under the influence of this drug. There may be health risks associated with consumption of this product. For use only by adults 21 and older. Keep out of the reach of children. Marijuana products may be purchased by persons 21 years of age or older. WAC 314-55-155(5)</p>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+  <script src="/assets/js/concept-11.js" defer></script>
+</body>
+</html>
